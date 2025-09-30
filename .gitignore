@@ -1,0 +1,16 @@
+*.env
+mysql/*.env
+wordpress/*.env
+
+wordpress/wp-content/uploads/
+
+*.log
+*.sql
+*.tar.gz
+*.zip
+
+node_modules/
+vendor/
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,43 @@
+name: "Le Croissant"
+
+services:
+  db: 
+    image: mysql:5.7
+    container_name: database-kontejner
+    env_file:
+      - ./mysql/mysql.env
+    volumes:
+      - db-data:/var/lib/mysql
+    networks:
+      - lecroissant-net
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-u", "root", "-proot"]
+      interval: 30s
+      timeout: 15s
+      retries: 5
+      start_period: 60s
+    restart: always
+
+  wordpress:
+    image: wordpress
+    container_name: wordpress-kontejner
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    env_file:
+      - ./wordpress/wordpress.env
+    volumes:
+      - ./wordpress:/var/www/html
+    networks:
+      - lecroissant-net
+    restart: always
+
+volumes:
+  wp-data:
+  db-data:
+
+networks:
+  lecroissant-net:
+    driver: bridge
