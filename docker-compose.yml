@@ -35,7 +35,6 @@ services:
     restart: always
 
 volumes:
-  wp-data:
   db-data:
 
 networks:

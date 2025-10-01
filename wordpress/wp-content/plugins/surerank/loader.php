@@ -35,7 +35,9 @@ use SureRank\Inc\Frontend\Common;
 use SureRank\Inc\Frontend\Crawl_Optimization;
 use SureRank\Inc\Frontend\Facebook;
 use SureRank\Inc\Frontend\Feed;
+use SureRank\Inc\Frontend\Image_Seo;
 use SureRank\Inc\Frontend\Meta_Data;
+use SureRank\Inc\Frontend\Meta_Tag_Injection;
 use SureRank\Inc\Frontend\Product;
 use SureRank\Inc\Frontend\Robots;
 use SureRank\Inc\Frontend\Seo_Popup as Seo_Popup_Frontend;
@@ -50,7 +52,9 @@ use SureRank\Inc\Functions\Get;
 use SureRank\Inc\Functions\Helper;
 use SureRank\Inc\Functions\Update;
 use SureRank\Inc\GoogleSearchConsole\Auth;
-use SureRank\Inc\Lib\SureRank_Nps_Survey;
+use SureRank\Inc\Modules\Ai_Auth\Init as Ai_Auth_Init;
+use SureRank\Inc\Modules\Content_Generation\Init as Content_Generation_Init;
+use SureRank\Inc\Lib\Surerank_Nps_Survey;
 use SureRank\Inc\Nps_Notice;
 use SureRank\Inc\Routes;
 use SureRank\Inc\Schema\Schemas;
@@ -59,6 +63,7 @@ use SureRank\Inc\Sitemap\Xml_Sitemap;
 use SureRank\Inc\ThirdPartyPlugins\Bricks;
 use SureRank\Inc\ThirdPartyPlugins\CartFlows;
 use SureRank\Inc\ThirdPartyPlugins\Elementor;
+use SureRank\Inc\Modules\FixSeoChecks\Init as Fix_Seo_Checks_Init;
 
 /**
  * Plugin_Loader
@@ -87,6 +92,7 @@ class Loader {
 		add_action( 'shutdown', [ $this, 'shutdown' ] );
 
 		add_action( 'init', [ $this, 'setup' ], 999 );
+		add_action( 'init', [ $this, 'load_nps' ], 99 );
 		add_action( 'init', [ $this, 'flush_rules' ], 999 );
 		add_action( 'init', [ $this, 'load_textdomain' ], 10 );
 		add_action( 'plugins_loaded', [ $this, 'load_routes' ], 10 );
@@ -103,11 +109,14 @@ class Loader {
 	 * @return void
 	 */
 	public function setup(): void {
+		do_action( 'surerank_before_load_components' );
+
 		$this->load_core_components();
 		$this->load_environment_components();
-		$this->load_conditional_components();
 		$this->load_background_processing();
 		$this->load_final_components();
+
+		do_action( 'surerank_after_load_components' );
 	}
 
 	/**
@@ -302,6 +311,9 @@ class Loader {
 			Sync::class,
 			Cron::class,
 			Checksum::class,
+			Ai_Auth_Init::class,
+			Content_Generation_Init::class,
+			Fix_Seo_Checks_Init::class,
 		];
 
 		$this->load_components( $core_components );
@@ -326,6 +338,10 @@ class Loader {
 	 * @return void
 	 */
 	private function load_admin_components(): void {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+
 		$admin_components = [
 			Seo_Popup::class,
 			Update_Timestamp::class,
@@ -360,6 +376,8 @@ class Loader {
 			Feed::class,
 			Seo_Popup_Frontend::class,
 			Meta_Data::class,
+			Image_Seo::class,
+			Meta_Tag_Injection::class,
 			Xml_Sitemap::class,
 			Archives::class,
 		];
@@ -369,17 +387,21 @@ class Loader {
 	}
 
 	/**
+	 * Load NPS Survey if conditions are met.
+	 */
+	public function load_nps(): void {
+		if ( $this->should_load_nps_survey() ) {
+			Surerank_Nps_Survey::get_instance();
+			Nps_Notice::get_instance();
+		}
+	}
+
+	/**
 	 * Load admin conditional components.
 	 *
 	 * @return void
 	 */
 	private function load_admin_conditional_components(): void {
-		// Load NPS Survey if available and not disabled.
-		if ( $this->should_load_nps_survey() ) {
-			SureRank_Nps_Survey::get_instance();
-			Nps_Notice::get_instance();
-		}
-
 		// Load Elementor integration if available.
 		if ( defined( 'ELEMENTOR_VERSION' ) ) {
 			Elementor::get_instance();
@@ -399,25 +421,12 @@ class Loader {
 	}
 
 	/**
-	 * Load components that depend on environment checks.
-	 *
-	 * @return void
-	 */
-	private function load_conditional_components(): void {
-		// Load NPS Survey globally if conditions are met.
-		if ( ! is_admin() && $this->should_load_nps_survey() ) {
-			SureRank_Nps_Survey::get_instance();
-			Nps_Notice::get_instance();
-		}
-	}
-
-	/**
 	 * Check if NPS Survey should be loaded.
 	 *
 	 * @return bool True if should load.
 	 */
 	private function should_load_nps_survey(): bool {
-		return class_exists( 'SureRank\Inc\Lib\SureRank_Nps_Survey' ) && ! apply_filters( 'surerank_disable_nps_survey', false );
+		return class_exists( 'SureRank\Inc\Lib\Surerank_Nps_Survey' ) && ! apply_filters( 'surerank_disable_nps_survey', false );
 	}
 
 	/**

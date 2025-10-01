@@ -39,21 +39,58 @@ class Utils {
 	 * @since 1.0.0
 	 */
 	public static function get_default_schemas() {
-		$schemas = [];
-		foreach ( self::get_schema_types() as $key => $class ) {
-			$instance  = $class::get_instance();
-			$schemas[] = $instance->schema_data();
-		}
+		return self::build_final_schemas( apply_filters( 'surerank_default_schemas', self::build_schemas_from_types( self::get_default_schema_types() ) ) );
+	}
 
-		$schemas = apply_filters( 'surerank_default_schemas', $schemas );
+	/**
+	 * Get Default Schema Options
+	 *
+	 * Retrieves all schema data (including Pro schemas) with unique IDs as keys.
+	 *
+	 * @return array<string, mixed> Schema data with unique IDs as keys.
+	 * @since 1.0.0
+	 */
+	public static function get_default_schema_options() {
+		return self::build_final_schemas( self::build_schemas_from_types( self::get_schema_types() ) );
+	}
 
+	/**
+	 * Build final schemas array with unique IDs as keys.
+	 *
+	 * Takes an array of schemas and assigns each a unique UUID key for
+	 * identification in the frontend and database storage.
+	 *
+	 * @param array<int|string, mixed> $schemas Array of schema data.
+	 * @return array<string, mixed> Schema data with unique IDs as keys.
+	 * @since 1.0.0
+	 */
+	public static function build_final_schemas( $schemas ) {
 		$result = [];
 		foreach ( $schemas as $key => $schema ) {
-			$unique_id            = self::generate_unique_id( $key );
+			$unique_id            = self::generate_unique_id();
 			$result[ $unique_id ] = $schema;
 		}
 
 		return $result;
+	}
+
+	/**
+	 * Build schemas array from schema type classes.
+	 *
+	 * Iterates through schema type class mappings, instantiates each class,
+	 * and calls their schema_data() method to generate schema configurations.
+	 *
+	 * @param array<string, string> $schema_types Schema type class mappings (type => class).
+	 * @return array<int, mixed> Array of schema data from each type class.
+	 * @since 1.0.0
+	 */
+	public static function build_schemas_from_types( $schema_types ) {
+		$schemas = [];
+		foreach ( $schema_types as $key => $class ) {
+			$instance  = $class::get_instance();
+			$schemas[] = $instance->schema_data();
+		}
+		return $schemas;
 	}
 
 	/**
@@ -65,7 +102,7 @@ class Utils {
 	 */
 	public static function get_schema_type_data() {
 		$schema_data = [];
-		foreach ( self::get_schema_types() as $key => $class ) {
+		foreach ( self::get_default_schema_types() as $key => $class ) {
 			$instance            = $class::get_instance();
 			$schema_data[ $key ] = $instance->get();
 		}
@@ -146,16 +183,25 @@ class Utils {
 	public static function get_schema_types() {
 		return apply_filters(
 			'surerank_schema_types',
-			[
-				'WebSite'        => WebSite::class,
-				'WebPage'        => WebPage::class,
-				'Organization'   => Organization::class,
-				'BreadcrumbList' => BreadcrumbList::class,
-				'Article'        => Article::class,
-				'SearchAction'   => Search_Action::class,
-				'Person'         => Person::class,
-			]
+			self::get_default_schema_types()
 		);
+	}
+
+	/**
+	 * Get Default Schema Types
+	 *
+	 * @return array<string, mixed> Default schema type class mappings.
+	 */
+	public static function get_default_schema_types() {
+		return [
+			'WebSite'        => WebSite::class,
+			'WebPage'        => WebPage::class,
+			'Organization'   => Organization::class,
+			'BreadcrumbList' => BreadcrumbList::class,
+			'Article'        => Article::class,
+			'SearchAction'   => Search_Action::class,
+			'Person'         => Person::class,
+		];
 	}
 
 	/**
@@ -163,10 +209,9 @@ class Utils {
 	 *
 	 * Generates a unique ID for a given schema type.
 	 *
-	 * @param string $type The schema type.
 	 * @return string The unique ID.
 	 */
-	private static function generate_unique_id( string $type ): string {
+	private static function generate_unique_id(): string {
 		return sprintf( '%s', wp_generate_uuid4() );
 	}
 

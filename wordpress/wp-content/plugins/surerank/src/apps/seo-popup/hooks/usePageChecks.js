@@ -25,6 +25,8 @@ import replacement from '@Functions/replacement';
 import { flat } from '@Functions/variables';
 import { getEditorData } from '@SeoPopup/modal';
 import { isPageBuilderActive } from '../components/page-seo-checks/analyzer/utils/page-builder';
+import { calculateCheckStatus } from '@SeoPopup/utils/calculate-check-status';
+import { ENABLE_PAGE_LEVEL_SEO } from '@/global/constants';
 
 const usePageChecks = () => {
 	const { setPageSeoCheck } = useDispatch( STORE_NAME );
@@ -52,12 +54,6 @@ const usePageChecks = () => {
 	}, [] );
 
 	const { categorizedChecks = {}, initializing } = pageSeoChecks;
-	const {
-		badChecks = [],
-		fairChecks = [],
-		passedChecks = [],
-		suggestionChecks = [],
-	} = categorizedChecks;
 	const [ , startTransition ] = useTransition();
 
 	const lastSnapshot = useRef( { postContent: '', permalink: '' } );
@@ -157,7 +153,12 @@ const usePageChecks = () => {
 	};
 
 	useLayoutEffect( () => {
-		if ( isPageBuilderEditor || ! settingsLoaded || ! initializing ) {
+		if (
+			isPageBuilderEditor ||
+			! settingsLoaded ||
+			! initializing ||
+			! ENABLE_PAGE_LEVEL_SEO
+		) {
 			return;
 		}
 
@@ -174,7 +175,12 @@ const usePageChecks = () => {
 	] );
 
 	useLayoutEffect( () => {
-		if ( isPageBuilderEditor || ! settingsLoaded || initializing ) {
+		if (
+			isPageBuilderEditor ||
+			! settingsLoaded ||
+			initializing ||
+			! ENABLE_PAGE_LEVEL_SEO
+		) {
 			return;
 		}
 		const updateChecks = debounce( async () => {
@@ -210,31 +216,9 @@ const usePageChecks = () => {
 		settingsLoaded,
 	] );
 
-	const status = useMemo( () => {
-		if ( badChecks?.length > 0 ) {
-			return 'error';
-		}
-		if ( fairChecks?.length > 0 ) {
-			return 'warning';
-		}
-		if ( suggestionChecks?.length > 0 ) {
-			return 'suggestion';
-		}
-		return 'success';
-	}, [ badChecks, fairChecks, suggestionChecks, passedChecks ] );
-
-	const counts = useMemo( () => {
-		return {
-			errorAndWarnings:
-				badChecks?.length +
-				fairChecks?.length +
-				suggestionChecks?.length,
-			success: passedChecks?.length,
-			error: badChecks?.length,
-			warning: fairChecks?.length,
-			suggestion: suggestionChecks?.length,
-		};
-	}, [ badChecks, fairChecks, suggestionChecks, passedChecks ] );
+	const { status, counts } = useMemo( () => {
+		return calculateCheckStatus( categorizedChecks );
+	}, [ categorizedChecks ] );
 
 	return {
 		status,

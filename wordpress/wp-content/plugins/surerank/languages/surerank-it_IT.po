@@ -13,7 +13,6 @@ msgstr ""
 "X-Generator: WP-CLI 2.11.0\n"
 "X-Domain: surerank\n"
 
-#. Plugin Name of the plugin
 #. Author of the plugin
 #: surerank.php
 #: inc/admin/dashboard.php:204
@@ -96,63 +95,62 @@ msgstr "Impossibile pre-elaborare l'HTML."
 msgid "Failed to parse HTML."
 msgstr "Impossibile analizzare l'HTML."
 
-#: inc/analyzer/post-analyzer.php:163
-#: inc/analyzer/term-analyzer.php:140
+#: inc/analyzer/post-analyzer.php:176
+#: inc/analyzer/term-analyzer.php:148
 msgid "Failed to update SEO checks"
 msgstr "Impossibile aggiornare i controlli SEO"
 
-#: inc/analyzer/post-analyzer.php:213
+#: inc/analyzer/post-analyzer.php:235
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Page contains at least one subheading."
 msgstr "La pagina contiene almeno un sottotitolo."
 
-#: inc/analyzer/post-analyzer.php:340
+#: inc/analyzer/post-analyzer.php:367
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "All images on this page have alt text attributes."
 msgstr "Tutte le immagini in questa pagina hanno attributi di testo alternativo."
 
-#: inc/analyzer/post-analyzer.php:343
-#: build/seo-popup/index.js:1
-msgid "One or more images on this page are missing alt text attributes."
-msgstr "Una o più immagini in questa pagina mancano di attributi di testo alternativo."
-
-#: inc/analyzer/post-analyzer.php:374
+#: inc/analyzer/post-analyzer.php:407
 msgid "The page does not contain any images."
 msgstr "La pagina non contiene immagini."
 
-#: inc/analyzer/post-analyzer.php:375
+#: inc/analyzer/post-analyzer.php:408
 msgid "Add images to improve the post/page's visual appeal and SEO."
 msgstr "Aggiungi immagini per migliorare l'appeal visivo e SEO del post/pagina."
 
-#: inc/analyzer/post-analyzer.php:386
+#: inc/analyzer/post-analyzer.php:419
 msgid "Images on the post/page have alt text attributes"
 msgstr "Le immagini nel post/pagina hanno attributi di testo alternativo"
 
-#: inc/analyzer/post-analyzer.php:424
+#: inc/analyzer/post-analyzer.php:457
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "This page includes images or videos to enhance content."
 msgstr "Questa pagina include immagini o video per migliorare il contenuto."
 
-#: inc/analyzer/post-analyzer.php:424
+#: inc/analyzer/post-analyzer.php:457
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "No images or videos found on this page."
 msgstr "Nessuna immagine o video trovato in questa pagina."
 
-#: inc/analyzer/post-analyzer.php:443
+#: inc/analyzer/post-analyzer.php:476
 msgid "No links found on the page."
 msgstr "Nessun link trovato nella pagina."
 
-#: inc/analyzer/post-analyzer.php:449
+#: inc/analyzer/post-analyzer.php:482
 msgid "Links are present on the page."
 msgstr "I link sono presenti nella pagina."
 
-#: inc/analyzer/post-analyzer.php:462
-#: inc/analyzer/term-analyzer.php:171
+#: inc/analyzer/post-analyzer.php:495
+#: inc/analyzer/term-analyzer.php:188
 msgid "No canonical URL provided."
 msgstr "Nessun URL canonico fornito."
 
-#: inc/analyzer/post-analyzer.php:470
-#: inc/analyzer/term-analyzer.php:179
+#: inc/analyzer/post-analyzer.php:503
+#: inc/analyzer/term-analyzer.php:196
 msgid "No permalink provided."
 msgstr "Nessun permalink fornito."
 
@@ -313,7 +311,7 @@ msgstr "Il titolo del motore di ricerca è presente ed è sotto i 60 caratteri."
 msgid "Search engine description exceeds %1$d characters."
 msgstr "La descrizione del motore di ricerca supera %1$d caratteri."
 
-#: inc/analyzer/term-analyzer.php:115
+#: inc/analyzer/term-analyzer.php:122
 msgid "Invalid term ID or term object."
 msgstr "ID termine o oggetto termine non valido."
 
@@ -368,11 +366,13 @@ msgid "The search engine description for the page is: \"%s\""
 msgstr "La descrizione del motore di ricerca per la pagina è: \"%s\""
 
 #: inc/analyzer/utils.php:152
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Canonical tag is not present on the page."
 msgstr "Il tag canonico non è presente nella pagina."
 
 #: inc/analyzer/utils.php:158
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Canonical tag is present on the page."
 msgstr "Il tag canonico è presente nella pagina."
@@ -383,12 +383,14 @@ msgid "No URL provided."
 msgstr "Nessun URL fornito."
 
 #: inc/analyzer/utils.php:179
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Page URL is short and SEO-friendly."
 msgstr "L'URL della pagina è breve e SEO-friendly."
 
 #. translators: %s is the URL length.
 #: inc/analyzer/utils.php:182
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 #, php-format,js-format
 msgid "Page URL is longer than %s characters and may affect SEO and readability."
@@ -406,110 +408,111 @@ msgstr "Nessun dato trovato"
 msgid "Settings updated"
 msgstr "Impostazioni aggiornate"
 
-#: inc/api/analyzer.php:1537
+#: inc/api/analyzer.php:1588
 msgid "Post ID is required."
 msgstr "L'ID post è richiesto."
 
-#: inc/api/analyzer.php:122
+#: inc/api/analyzer.php:123
 msgid "Invalid Post ID."
 msgstr "ID Post non valido."
 
-#: inc/api/analyzer.php:1590
+#: inc/api/analyzer.php:1641
 msgid "SEO checks retrieved from cache."
 msgstr "Controlli SEO recuperati dalla cache."
 
-#: inc/api/analyzer.php:1613
+#: inc/api/analyzer.php:1664
 msgid "SEO checks completed."
 msgstr "Controlli SEO completati."
 
-#: inc/api/analyzer.php:145
+#: inc/api/analyzer.php:146
 msgid "Taxonomy and term ID are required."
 msgstr "Taxonomia e ID termine sono richiesti."
 
-#: inc/api/analyzer.php:1652
+#: inc/api/analyzer.php:1703
 msgid "Taxonomy SEO checks retrieved from cache."
 msgstr "Controlli SEO della tassonomia recuperati dalla cache."
 
-#: inc/api/analyzer.php:1675
+#: inc/api/analyzer.php:1726
 msgid "Taxonomy SEO checks found."
 msgstr "Controlli SEO della tassonomia trovati."
 
-#: inc/api/analyzer.php:433
+#: inc/api/analyzer.php:434
 msgid "Google Search Console is connected."
 msgstr "Google Search Console è connesso."
 
-#: inc/api/analyzer.php:434
+#: inc/api/analyzer.php:435
 msgid "Google Search Console is not connected."
 msgstr "Google Search Console non è connesso."
 
-#: inc/api/analyzer.php:486
+#: inc/api/analyzer.php:532
 msgid "No other SEO plugin detected on the site."
 msgstr "Nessun altro plugin SEO rilevato sul sito."
 
-#: inc/api/analyzer.php:490
+#: inc/api/analyzer.php:536
 msgid "More than one SEO plugin detected on the site."
 msgstr "Più di un plugin SEO rilevato sul sito."
 
-#: inc/api/analyzer.php:526
+#: inc/api/analyzer.php:572
 msgid "Site tagline is set in WordPress settings."
 msgstr "Il tagline del sito è impostato nelle impostazioni di WordPress."
 
-#: inc/api/analyzer.php:526
+#: inc/api/analyzer.php:572
 msgid "Site tagline is not set in WordPress settings."
 msgstr "Il tagline del sito non è impostato nelle impostazioni di WordPress."
 
 #. translators: %s is the URL of the surerank settings page
-#: inc/api/analyzer.php:542
+#: inc/api/analyzer.php:588
 #, php-format
 msgid "Set the site tagline on <a href=\"%s\">General settings page</a>."
 msgstr "Imposta il tagline del sito nella <a href=\"%s\">pagina delle impostazioni generali</a>."
 
-#: inc/api/analyzer.php:562
+#: inc/api/analyzer.php:608
 msgid "Robots.txt file is accessible."
 msgstr "Il file Robots.txt è accessibile."
 
-#: inc/api/analyzer.php:563
+#: inc/api/analyzer.php:609
 msgid "Robots.txt file is not accessible."
 msgstr "Il file Robots.txt non è accessibile."
 
-#: inc/api/analyzer.php:607
+#: inc/api/analyzer.php:653
 msgid "Search engine visibility is not blocked in WordPress settings."
 msgstr "La visibilità sui motori di ricerca non è bloccata nelle impostazioni di WordPress."
 
-#: inc/api/analyzer.php:608
+#: inc/api/analyzer.php:654
 msgid "Search engine visibility is blocked in WordPress settings."
 msgstr "La visibilità sui motori di ricerca è bloccata nelle impostazioni di WordPress."
 
-#: inc/api/analyzer.php:610
+#: inc/api/analyzer.php:656
 msgid "Search engine visibility settings need to be enabled. The “Discourage search engines from indexing this site” option in WordPress settings must remain unchecked to allow normal crawling and indexing."
 msgstr "Le impostazioni di visibilità sui motori di ricerca devono essere abilitate. L'opzione \"Discoraggia i motori di ricerca dall'indicizzare questo sito\" nelle impostazioni di WordPress deve rimanere deselezionata per consentire una scansione e un'indicizzazione normali."
 
-#: inc/api/analyzer.php:653
+#: inc/api/analyzer.php:699
 msgid "XML sitemap is accessible to search engines."
 msgstr "La mappa del sito XML è accessibile ai motori di ricerca."
 
-#: inc/api/analyzer.php:654
+#: inc/api/analyzer.php:700
 msgid "XML sitemap is not accessible to search engines."
 msgstr "La mappa del sito XML non è accessibile ai motori di ricerca."
 
-#: inc/api/analyzer.php:728
+#: inc/api/analyzer.php:774
 msgid "Post not found"
 msgstr "Post non trovato"
 
-#: inc/api/analyzer.php:1730
-#: inc/api/analyzer.php:1753
+#: inc/api/analyzer.php:1781
+#: inc/api/analyzer.php:1804
 msgid "Link is broken"
 msgstr "Il link è rotto"
 
-#: inc/api/analyzer.php:745
+#: inc/api/analyzer.php:791
 msgid "Link is not broken"
 msgstr "Il link non è rotto"
 
-#: inc/api/analyzer.php:1294
+#: inc/api/analyzer.php:1345
 msgid "These broken links were found on the page: "
 msgstr "Questi link rotti sono stati trovati nella pagina:"
 
-#: inc/api/analyzer.php:1299
+#: inc/api/analyzer.php:1350
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "One or more broken links found on the page."
 msgstr "Uno o più link rotti trovati nella pagina."
@@ -580,11 +583,11 @@ msgstr "Nessun ID termine fornito."
 msgid "No term found."
 msgstr "Nessun termine trovato."
 
-#: inc/google-search-console/controller.php:119
+#: inc/google-search-console/controller.php:122
 msgid "No site URL found"
 msgstr "Nessun URL del sito trovato"
 
-#: inc/google-search-console/controller.php:150
+#: inc/google-search-console/controller.php:153
 msgid "No data found for the selected date range."
 msgstr "Nessun dato trovato per l'intervallo di date selezionato."
 
@@ -592,7 +595,8 @@ msgstr "Nessun dato trovato per l'intervallo di date selezionato."
 msgid "Invalid credentials"
 msgstr "Credenziali non valide"
 
-#: inc/google-search-console/google-console.php:105
+#: inc/google-search-console/google-console.php:103
+#: inc/google-search-console/site-verification.php:61
 msgid "Unknown error"
 msgstr "Errore sconosciuto"
 
@@ -830,7 +834,7 @@ msgid "Image"
 msgstr "Immagine"
 
 #: inc/schema/helper.php:109
-#: inc/schema/products.php:143
+#: inc/schema/products.php:158
 #: inc/schema/types/product.php:135
 msgid "Product Image"
 msgstr "Immagine del prodotto"
@@ -1202,103 +1206,103 @@ msgstr "Entità principale della pagina"
 msgid "Identify the main entity being described on the page, such as an article, product, or event. This helps search engines understand the primary focus of the page through structured data."
 msgstr "Identifica l'entità principale descritta nella pagina, come un articolo, un prodotto o un evento. Questo aiuta i motori di ricerca a comprendere il focus principale della pagina attraverso dati strutturati."
 
-#: inc/schema/products.php:131
+#: inc/schema/products.php:146
 msgid "Product Price"
 msgstr "Prezzo del prodotto"
 
-#: inc/schema/products.php:132
+#: inc/schema/products.php:147
 msgid "Product Price Including Tax"
 msgstr "Prezzo del prodotto inclusa la tassa"
 
-#: inc/schema/products.php:133
+#: inc/schema/products.php:148
 msgid "Product Low Price (variable product)"
 msgstr "Prezzo minimo del prodotto (prodotto variabile)"
 
-#: inc/schema/products.php:134
+#: inc/schema/products.php:149
 msgid "Product High Price (variable product)"
 msgstr "Prezzo massimo del prodotto (prodotto variabile)"
 
-#: inc/schema/products.php:135
+#: inc/schema/products.php:150
 msgid "Product Offer Count (variable product)"
 msgstr "Conteggio delle offerte del prodotto (prodotto variabile)"
 
-#: inc/schema/products.php:136
+#: inc/schema/products.php:151
 msgid "Product Sale Price Date \"From\""
 msgstr "Data di vendita del prodotto \"Da\""
 
-#: inc/schema/products.php:137
+#: inc/schema/products.php:152
 msgid "Product Sale Price Date \"To\""
 msgstr "Data di vendita del prodotto \"A\""
 
-#: inc/schema/products.php:138
+#: inc/schema/products.php:153
 msgid "Product SKU"
 msgstr "SKU del prodotto"
 
-#: inc/schema/products.php:139
+#: inc/schema/products.php:154
 msgid "Product Stock Status"
 msgstr "Stato di magazzino del prodotto"
 
-#: inc/schema/products.php:140
+#: inc/schema/products.php:155
 msgid "Product Currency"
 msgstr "Valuta del prodotto"
 
-#: inc/schema/products.php:141
+#: inc/schema/products.php:156
 msgid "Product Rating Value"
 msgstr "Valore della valutazione del prodotto"
 
-#: inc/schema/products.php:142
+#: inc/schema/products.php:157
 msgid "Product Review Count"
 msgstr "Conteggio delle recensioni del prodotto"
 
-#: inc/schema/products.php:144
+#: inc/schema/products.php:159
 msgid "Product Image Width"
 msgstr "Larghezza dell'immagine del prodotto"
 
-#: inc/schema/products.php:145
+#: inc/schema/products.php:160
 msgid "Product Image Height"
 msgstr "Altezza dell'immagine del prodotto"
 
-#: inc/schema/products.php:146
+#: inc/schema/products.php:161
 msgid "Product Description"
 msgstr "Descrizione del prodotto"
 
-#: inc/schema/products.php:147
+#: inc/schema/products.php:162
 msgid "Product Variant SKU"
 msgstr "SKU della variante del prodotto"
 
-#: inc/schema/products.php:148
+#: inc/schema/products.php:163
 msgid "Product Variant Name"
 msgstr "Nome della variante del prodotto"
 
-#: inc/schema/products.php:149
+#: inc/schema/products.php:164
 msgid "Product Variant URL"
 msgstr "URL della variante del prodotto"
 
-#: inc/schema/products.php:150
+#: inc/schema/products.php:165
 msgid "Product Variant Image"
 msgstr "Immagine della variante del prodotto"
 
-#: inc/schema/products.php:151
+#: inc/schema/products.php:166
 msgid "Product Variant Size"
 msgstr "Taglia della variante del prodotto"
 
-#: inc/schema/products.php:152
+#: inc/schema/products.php:167
 msgid "Product Variant Color"
 msgstr "Colore della variante del prodotto"
 
-#: inc/schema/products.php:153
+#: inc/schema/products.php:168
 msgid "Product Variant Description"
 msgstr "Descrizione della variante del prodotto"
 
-#: inc/schema/products.php:154
+#: inc/schema/products.php:169
 msgid "Product Variant Sale Price"
 msgstr "Prezzo di vendita della variante del prodotto"
 
-#: inc/schema/products.php:155
+#: inc/schema/products.php:170
 msgid "Product Variant Regular Price"
 msgstr "Prezzo regolare della variante del prodotto"
 
-#: inc/schema/products.php:156
+#: inc/schema/products.php:171
 msgid "Product Variant Stock Status"
 msgstr "Stato di magazzino della variante del prodotto"
 
@@ -2898,14 +2902,6 @@ msgid "Select a site"
 msgstr "Seleziona un sito"
 
 #: build/admin-dashboard/index.js:1
-msgid "No Verified Site Found"
-msgstr "Nessun sito verificato trovato"
-
-#: build/admin-dashboard/index.js:1
-msgid "Add and verify your site in Google Search Console to start seeing insights here. "
-msgstr "Aggiungi e verifica il tuo sito in Google Search Console per iniziare a vedere le informazioni qui."
-
-#: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
 msgid "Learn more"
 msgstr "Scopri di più"
@@ -3003,28 +2999,12 @@ msgid "View"
 msgstr "Visualizza"
 
 #: build/admin-dashboard/index.js:1
-msgid "Unlock Content Insights"
-msgstr "Sblocca le informazioni sui contenuti"
-
-#: build/admin-dashboard/index.js:1
-msgid "See what's driving traffic, content score, rankings, and performance trends."
-msgstr "Scopri cosa guida il traffico, il punteggio dei contenuti, le classifiche e le tendenze delle prestazioni."
-
-#: build/admin-dashboard/index.js:1
-msgid "Upgrade"
-msgstr "Aggiorna"
-
-#: build/admin-dashboard/index.js:1
 msgid "View Full Report"
 msgstr "Visualizza rapporto completo"
 
 #: build/admin-dashboard/index.js:1
 msgid "Content Analysis"
 msgstr "Analisi dei contenuti"
-
-#: build/admin-dashboard/index.js:1
-msgid "Content Gap"
-msgstr "Gap di contenuto"
 
 #: build/admin-dashboard/index.js:1
 msgid "Search by URL or title"
@@ -3148,14 +3128,6 @@ msgstr "SureForms"
 #: build/admin-dashboard/index.js:1
 msgid "Best no code WordPress form builder"
 msgstr "Miglior creatore di moduli WordPress senza codice"
-
-#: build/admin-dashboard/index.js:1
-msgid "OttoKit"
-msgstr "OttoKit"
-
-#: build/admin-dashboard/index.js:1
-msgid "Automate your WordPress setup."
-msgstr "Automatizza la configurazione del tuo WordPress."
 
 #: build/admin-dashboard/index.js:1
 msgid "Open Support Ticket"
@@ -3301,10 +3273,6 @@ msgid "Site SEO Analysis"
 msgstr "Analisi SEO del sito"
 
 #: build/admin-dashboard/index.js:1
-msgid " Fix All for Me"
-msgstr "Correggi tutto per me"
-
-#: build/admin-dashboard/index.js:1
 msgid "No Results Found"
 msgstr "Nessun risultato trovato"
 
@@ -3386,18 +3354,8 @@ msgstr "Abilita Archivio Autore"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
-msgid "Displays all posts published by a specific author. Useful for showcasing an author’s contributions and helping search engines understand authorship and topical relevance."
-msgstr "Mostra tutti i post pubblicati da un autore specifico. Utile per mettere in mostra i contributi di un autore e aiutare i motori di ricerca a comprendere la paternità e la rilevanza tematica."
-
-#: build/admin-dashboard/index.js:1
-#: build/admin-onboarding/index.js:1
 msgid "Enable Date Archive"
 msgstr "Abilita Archivio Data"
-
-#: build/admin-dashboard/index.js:1
-#: build/admin-onboarding/index.js:1
-msgid "Groups posts by month or year. Helps visitors explore content chronologically and allows search engines to better index time-based content."
-msgstr "Raggruppa i post per mese o anno. Aiuta i visitatori a esplorare i contenuti cronologicamente e consente ai motori di ricerca di indicizzare meglio i contenuti basati sul tempo."
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
@@ -3491,18 +3449,21 @@ msgstr "Il nome del sito utilizzato nei titoli e nelle descrizioni meta è preso
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Site Icon: "
 msgstr "Icona del sito:"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "The site icon (favicon) appears in browser tabs, bookmarks, and mobile devices. To update it, go to General Settings → Site Icon and upload a new image under Site Identity."
 msgstr "L'icona del sito (favicon) appare nelle schede del browser, nei segnalibri e sui dispositivi mobili. Per aggiornarla, vai su Impostazioni generali → Icona del sito e carica una nuova immagine sotto Identità del sito."
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Change Here"
 msgstr "Cambia qui"
@@ -3532,6 +3493,7 @@ msgstr "Anteprima del motore di ricerca"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "View a preview of how your page may appear in search engine results. This preview is for guidance only and might not exactly match how search engines display your content."
 msgstr "Visualizza un'anteprima di come la tua pagina potrebbe apparire nei risultati dei motori di ricerca. Questa anteprima è solo a scopo indicativo e potrebbe non corrispondere esattamente a come i motori di ricerca visualizzano il tuo contenuto."
@@ -3684,6 +3646,7 @@ msgstr "Post di esempio - Sito di test"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "This content will be set as the meta description tag and may appear in search results. Keep it short and clearly explain what the page is about."
 msgstr "Questo contenuto sarà impostato come tag di descrizione meta e potrebbe apparire nei risultati di ricerca. Mantienilo breve e spiega chiaramente di cosa tratta la pagina."
@@ -3694,36 +3657,42 @@ msgstr "Titolo del termine"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "No index"
 msgstr "Nessun indice"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Prevents search engines from listing your page in search results."
 msgstr "Impedisce ai motori di ricerca di elencare la tua pagina nei risultati di ricerca."
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "No follow"
 msgstr "Nessun follow"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Tells search engines not to follow any links on your page."
 msgstr "Indica ai motori di ricerca di non seguire alcun link sulla tua pagina."
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "No archive"
 msgstr "Nessun archivio"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Blocks search engines from storing a cached version of your page."
 msgstr "Blocca i motori di ricerca dal memorizzare una versione cache della tua pagina."
@@ -4014,11 +3983,6 @@ msgstr "%1$d su %2$d controlli sono stati completati."
 
 #: build/admin-seo-bar/index.js:1
 #: build/seo-popup/index.js:1
-msgid "Passed Checks"
-msgstr "Controlli superati"
-
-#: build/admin-seo-bar/index.js:1
-#: build/seo-popup/index.js:1
 msgid "Passed"
 msgstr "Superato"
 
@@ -4083,23 +4047,28 @@ msgstr "Schemi in uso"
 msgid "No schemas configured."
 msgstr "Nessuno schema configurato."
 
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "This page includes video(s) but no images."
 msgstr "Questa pagina include video ma nessuna immagine."
 
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "No links found on this page."
 msgstr "Nessun link trovato in questa pagina."
 
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Links are present on this page."
 msgstr "I link sono presenti in questa pagina."
 
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Page does not contain at least one subheading."
 msgstr "La pagina non contiene almeno un sottotitolo."
 
-#: inc/analyzer/post-analyzer.php:488
+#: inc/analyzer/post-analyzer.php:521
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "No broken links found on the page."
 msgstr "Nessun link interrotto trovato nella pagina."
@@ -4124,10 +4093,8 @@ msgstr "I tag Open Graph sono presenti nella pagina."
 msgid "Open Graph tags are not present on the page."
 msgstr "I tag Open Graph non sono presenti nella pagina."
 
-#: build/seo-popup/index.js:1
-msgid "Page SEO Checks"
-msgstr "Controlli SEO della pagina"
-
+#: build/bricks/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "SureRank Meta Box"
 msgstr "Casella Meta SureRank"
@@ -4153,7 +4120,7 @@ msgid "Search engine description of the home page is present and under 160 chara
 msgstr "La descrizione del motore di ricerca della homepage è presente ed è sotto i 160 caratteri."
 
 #. translators: %s is the URL of the surerank settings page
-#: inc/api/analyzer.php:613
+#: inc/api/analyzer.php:659
 #, php-format
 msgid "Set the search engine visibility on <a href=\"%s\">WordPress Reading settings page</a>."
 msgstr "Imposta la visibilità del motore di ricerca nella <a href=\"%s\">pagina delle impostazioni di lettura di WordPress</a>."
@@ -4208,6 +4175,7 @@ msgid_plural "Warnings"
 msgstr[0] "Avviso"
 msgstr[1] ""
 
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "These broken links were found on the page:"
 msgstr "Questi link interrotti sono stati trovati nella pagina:"
@@ -4365,17 +4333,13 @@ msgstr "Query di ricerca"
 msgid "Search query (only available on search results page)"
 msgstr "Query di ricerca (disponibile solo nella pagina dei risultati di ricerca)"
 
-#: loader.php:277
+#: loader.php:286
 msgid "Rate our plugin"
 msgstr "Valuta il nostro plugin"
 
 #: build/admin-dashboard/index.js:1
 msgid "Learn about Google Search Console and how SureRank uses it for optimizing your website."
 msgstr "Scopri Google Search Console e come SureRank lo usa per ottimizzare il tuo sito web."
-
-#: build/admin-dashboard/index.js:1
-msgid "Fix All for Me"
-msgstr "Risolvi tutto per me"
 
 #: build/admin-onboarding/index.js:1
 #, js-format
@@ -4447,20 +4411,16 @@ msgstr "In arrivo presto in SureRank Pro."
 msgid "Join Waitlist"
 msgstr "Iscriviti alla lista d'attesa"
 
-#: build/seo-popup/index.js:1
-#, js-format
-msgid "%1$s %2$s need attention. Click to see"
-msgstr "%1$s %2$s necessitano attenzione. Clicca per vedere"
-
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/admin-seo-bar/index.js:1
+#: build/bricks/index.js:1
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "issue"
 msgid_plural "issues"
 msgstr[0] "problema"
 msgstr[1] ""
-
-#: build/seo-popup/index.js:1
-msgid "All SEO checks passed. Click to see"
-msgstr "Tutti i controlli SEO sono stati superati. Clicca per vedere"
 
 #: build/admin-dashboard/index.js:1
 #: build/admin-seo-bar/index.js:1
@@ -4522,8 +4482,8 @@ msgstr "Spesso è la prima cosa che qualcuno vede prima di visitare il tuo sito.
 #: inc/analyzer/seo-analyzer.php:655
 #: inc/analyzer/seo-analyzer.php:780
 #: inc/analyzer/seo-analyzer.php:1056
-#: inc/api/analyzer.php:501
-#: inc/api/analyzer.php:531
+#: inc/api/analyzer.php:547
+#: inc/api/analyzer.php:577
 msgid "Why this matters:"
 msgstr "Perché è importante:"
 
@@ -4730,10 +4690,10 @@ msgstr "Se i motori di ricerca vedono più versioni della stessa pagina, potrebb
 #: inc/analyzer/seo-analyzer.php:658
 #: inc/analyzer/seo-analyzer.php:735
 #: inc/analyzer/seo-analyzer.php:783
-#: inc/api/analyzer.php:443
-#: inc/api/analyzer.php:534
-#: inc/api/analyzer.php:572
-#: inc/api/analyzer.php:663
+#: inc/api/analyzer.php:444
+#: inc/api/analyzer.php:580
+#: inc/api/analyzer.php:618
+#: inc/api/analyzer.php:709
 msgid "What you can do:"
 msgstr "Cosa puoi fare:"
 
@@ -4768,9 +4728,9 @@ msgstr "Questo può accadere se la tua homepage è stata spostata, eliminata o c
 #: inc/analyzer/seo-analyzer.php:586
 #: inc/analyzer/seo-analyzer.php:623
 #: inc/analyzer/seo-analyzer.php:732
-#: inc/api/analyzer.php:440
-#: inc/api/analyzer.php:569
-#: inc/api/analyzer.php:660
+#: inc/api/analyzer.php:441
+#: inc/api/analyzer.php:615
+#: inc/api/analyzer.php:706
 msgid "Why it matters:"
 msgstr "Perché è importante:"
 
@@ -4894,134 +4854,134 @@ msgstr "Dove aggiungerlo:"
 msgid "When uploading or editing images in WordPress, you’ll see an “ALT text” field in the media settings. Fill this out for each image on your homepage."
 msgstr "Quando carichi o modifichi immagini in WordPress, vedrai un campo \"testo ALT\" nelle impostazioni multimediali. Compila questo campo per ogni immagine sulla tua homepage."
 
-#: inc/api/analyzer.php:1501
-#: inc/api/analyzer.php:1524
+#: inc/api/analyzer.php:1552
+#: inc/api/analyzer.php:1575
 msgid "Type of check to delete. Can be \"post\" or \"taxonomy\"."
 msgstr "Tipo di controllo da eliminare. Può essere \"post\" o \"tassonomia\"."
 
-#: inc/api/analyzer.php:207
+#: inc/api/analyzer.php:208
 msgid "Checks ignored."
 msgstr "Controlli ignorati."
 
-#: inc/api/analyzer.php:244
+#: inc/api/analyzer.php:245
 msgid "Checks unignored."
 msgstr "Controlli non ignorati."
 
-#: inc/api/analyzer.php:329
+#: inc/api/analyzer.php:330
 msgid "Check ignored for post."
 msgstr "Controllo ignorato per il post."
 
-#: inc/api/analyzer.php:357
+#: inc/api/analyzer.php:358
 msgid "Check unignored for post."
 msgstr "Controllo non ignorato per il post."
 
-#: inc/api/analyzer.php:380
+#: inc/api/analyzer.php:381
 msgid "Ignored checks retrieved."
 msgstr "Controlli ignorati recuperati."
 
-#: inc/api/analyzer.php:437
+#: inc/api/analyzer.php:438
 msgid "Google Search Console is a free tool that shows how your site is doing in Google search — how many people are finding it, what they’re searching for, and which pages are getting the most attention."
 msgstr "Google Search Console è uno strumento gratuito che mostra come il tuo sito si comporta nella ricerca di Google: quante persone lo trovano, cosa cercano e quali pagine ricevono più attenzione."
 
-#: inc/api/analyzer.php:438
+#: inc/api/analyzer.php:439
 msgid "Connecting Search Console to your site doesn’t change anything on the front end — but it gives you a behind-the-scenes view of what’s working. SureRank uses this connection to show useful insights directly in your dashboard."
 msgstr "Collegare Search Console al tuo sito non cambia nulla sul front end, ma ti offre una visione dietro le quinte di cosa funziona. SureRank utilizza questa connessione per mostrare informazioni utili direttamente nella tua dashboard."
 
-#: inc/api/analyzer.php:462
+#: inc/api/analyzer.php:520
 msgid "SEO plugins help manage how your site appears in search engines. They control important things like titles, meta descriptions, canonical tags, and structured data. "
 msgstr "I plugin SEO aiutano a gestire come il tuo sito appare nei motori di ricerca. Controllano cose importanti come titoli, meta descrizioni, tag canonici e dati strutturati."
 
 #. translators: %s is the list of active plugins
-#: inc/api/analyzer.php:497
+#: inc/api/analyzer.php:543
 #, php-format
 msgid "Currently active plugins : %s"
 msgstr "Plugin attivi attualmente: %s"
 
-#: inc/api/analyzer.php:498
+#: inc/api/analyzer.php:544
 msgid "But here’s something many site owners don’t realize — using more than one SEO plugin at the same time can lead to issues."
 msgstr "Ma ecco qualcosa che molti proprietari di siti non si rendono conto: utilizzare più di un plugin SEO contemporaneamente può portare a problemi."
 
-#: inc/api/analyzer.php:502
+#: inc/api/analyzer.php:548
 msgid "Most SEO plugins try to manage the same parts of your site. When two plugins do this together, they can send mixed signals to search engines. This might affect how your content is indexed or shown in results. It also makes it harder to know which tool is changing what."
 msgstr "La maggior parte dei plugin SEO cerca di gestire le stesse parti del tuo sito. Quando due plugin lo fanno insieme, possono inviare segnali misti ai motori di ricerca. Questo potrebbe influenzare come il tuo contenuto viene indicizzato o mostrato nei risultati. Rende anche più difficile sapere quale strumento sta cambiando cosa."
 
-#: inc/api/analyzer.php:504
+#: inc/api/analyzer.php:550
 msgid "What to keep in mind:"
 msgstr "Cosa tenere a mente:"
 
-#: inc/api/analyzer.php:505
+#: inc/api/analyzer.php:551
 msgid "Keeping just one SEO plugin active ensures your settings stay clean and consistent. It’s easier to manage, avoids conflicts, and helps search engines read your site clearly."
 msgstr "Mantenere attivo solo un plugin SEO garantisce che le tue impostazioni rimangano pulite e coerenti. È più facile da gestire, evita conflitti e aiuta i motori di ricerca a leggere chiaramente il tuo sito."
 
-#: inc/api/analyzer.php:507
+#: inc/api/analyzer.php:553
 msgid "SureRank is designed to handle everything you need in one place — so there’s no need for multiple plugins doing the same job."
 msgstr "SureRank è progettato per gestire tutto ciò di cui hai bisogno in un unico posto, quindi non c'è bisogno di più plugin che svolgono lo stesso lavoro."
 
-#: inc/api/analyzer.php:528
+#: inc/api/analyzer.php:574
 msgid "Your site tagline is a simple line that helps explain what your website is about. It often shows up in the browser tab, homepage, or in search snippets — depending on your theme or SEO settings."
 msgstr "Il tuo slogan del sito è una semplice frase che aiuta a spiegare di cosa tratta il tuo sito web. Spesso appare nella scheda del browser, nella homepage o nei frammenti di ricerca, a seconda del tuo tema o delle impostazioni SEO."
 
-#: inc/api/analyzer.php:529
+#: inc/api/analyzer.php:575
 msgid "Leaving it blank, using a default message like “Just another WordPress site,” or writing something unclear doesn’t help people or search engines understand your site."
 msgstr "Lasciarlo vuoto, utilizzare un messaggio predefinito come \"Solo un altro sito WordPress\" o scrivere qualcosa di poco chiaro non aiuta le persone o i motori di ricerca a capire il tuo sito."
 
-#: inc/api/analyzer.php:532
+#: inc/api/analyzer.php:578
 msgid "A good tagline can instantly tell visitors what your site offers — and make it more appealing in search results. Think of it like a mini pitch that follows your site name."
 msgstr "Un buon slogan può immediatamente dire ai visitatori cosa offre il tuo sito e renderlo più attraente nei risultati di ricerca. Pensalo come un mini discorso che segue il nome del tuo sito."
 
-#: inc/api/analyzer.php:535
+#: inc/api/analyzer.php:581
 msgid "Write one short sentence that describes your site’s purpose or audience. For example: "
 msgstr "Scrivi una breve frase che descriva lo scopo o il pubblico del tuo sito. Ad esempio:"
 
-#: inc/api/analyzer.php:536
+#: inc/api/analyzer.php:582
 msgid "“Simple budgeting tools for everyday people”"
 msgstr "“Strumenti di budgeting semplici per persone comuni”"
 
-#: inc/api/analyzer.php:537
+#: inc/api/analyzer.php:583
 msgid "“Home workouts and fitness tips that fit your schedule”"
 msgstr "“Allenamenti a casa e consigli di fitness che si adattano al tuo programma”"
 
-#: inc/api/analyzer.php:538
+#: inc/api/analyzer.php:584
 msgid "Keep it short, specific, and friendly. You can change it from the WordPress settings."
 msgstr "Mantienilo breve, specifico e amichevole. Puoi cambiarlo dalle impostazioni di WordPress."
 
-#: inc/api/analyzer.php:565
+#: inc/api/analyzer.php:611
 msgid "Your site uses a small file called robots.txt to guide search engines on where they can and can’t go. It’s like a set of instructions that says, “You’re welcome to look here — but please don’t touch this part.”"
 msgstr "Il tuo sito utilizza un piccolo file chiamato robots.txt per guidare i motori di ricerca su dove possono e non possono andare. È come un insieme di istruzioni che dice: \"Sei il benvenuto a guardare qui, ma per favore non toccare questa parte.\""
 
-#: inc/api/analyzer.php:567
+#: inc/api/analyzer.php:613
 msgid "Most of the time, WordPress creates this automatically. But if the file is missing or misconfigured, search engines might avoid pages they’re actually allowed to visit — or worse, miss important content altogether."
 msgstr "Nella maggior parte dei casi, WordPress crea questo automaticamente. Ma se il file è mancante o mal configurato, i motori di ricerca potrebbero evitare pagine che in realtà possono visitare, o peggio, perdere contenuti importanti del tutto."
 
-#: inc/api/analyzer.php:570
+#: inc/api/analyzer.php:616
 msgid "Without a robots.txt file, search engines may not crawl your site properly, or they might spend too much time on pages that don’t matter. With a working file, your site can be explored more efficiently."
 msgstr "Senza un file robots.txt, i motori di ricerca potrebbero non esplorare correttamente il tuo sito, o potrebbero spendere troppo tempo su pagine che non contano. Con un file funzionante, il tuo sito può essere esplorato in modo più efficiente."
 
-#: inc/api/analyzer.php:573
+#: inc/api/analyzer.php:619
 msgid "Check if your robots.txt file is available by visiting yourdomain.com/robots.txt in your browser. If it opens and lists some basic rules (even if you don’t understand them), that means it’s active. "
 msgstr "Controlla se il tuo file robots.txt è disponibile visitando yourdomain.com/robots.txt nel tuo browser. Se si apre e elenca alcune regole di base (anche se non le capisci), significa che è attivo."
 
-#: inc/api/analyzer.php:575
+#: inc/api/analyzer.php:621
 msgid "SureRank takes care of this by default — so if it’s missing, we’ll help you fix it easily."
 msgstr "SureRank si occupa di questo per impostazione predefinita, quindi se manca, ti aiuteremo a risolverlo facilmente."
 
-#: inc/api/analyzer.php:656
+#: inc/api/analyzer.php:702
 msgid "A sitemap is like a guide or map that helps search engines explore your website more efficiently. It lists out the important pages on your site and gives search engines a clear path to follow — like a floor plan showing where everything is. This way, nothing important gets missed."
 msgstr "Una mappa del sito è come una guida o una mappa che aiuta i motori di ricerca a esplorare il tuo sito web in modo più efficiente. Elenca le pagine importanti del tuo sito e fornisce ai motori di ricerca un percorso chiaro da seguire, come una pianta che mostra dove si trova tutto. In questo modo, nulla di importante viene trascurato."
 
-#: inc/api/analyzer.php:658
+#: inc/api/analyzer.php:704
 msgid "Think of it like this: if your website was a story, the sitemap would be the chapter list — helping Google and other search engines jump to the right sections. It doesn’t change how your site looks to visitors, but it makes a big difference in how your site is discovered and understood behind the scenes."
 msgstr "Pensala così: se il tuo sito web fosse una storia, la mappa del sito sarebbe l'elenco dei capitoli, aiutando Google e altri motori di ricerca a saltare alle sezioni giuste. Non cambia l'aspetto del tuo sito per i visitatori, ma fa una grande differenza nel modo in cui il tuo sito viene scoperto e compreso dietro le quinte."
 
-#: inc/api/analyzer.php:661
+#: inc/api/analyzer.php:707
 msgid "Without a sitemap, search engines might miss some of your pages or take longer to find new ones. That can slow down how quickly your updates appear in search results. With a sitemap, they get a clear overview of your content and can index it faster and more accurately — which can help improve visibility."
 msgstr "Senza una mappa del sito, i motori di ricerca potrebbero perdere alcune delle tue pagine o impiegare più tempo a trovare quelle nuove. Questo può rallentare la velocità con cui i tuoi aggiornamenti appaiono nei risultati di ricerca. Con una mappa del sito, ottengono una panoramica chiara dei tuoi contenuti e possono indicizzarli più rapidamente e con maggiore precisione, il che può aiutare a migliorare la visibilità."
 
-#: inc/api/analyzer.php:664
+#: inc/api/analyzer.php:710
 msgid "Check that your sitemap is active and accessible. You can usually visit it at a link like yourdomain.com/sitemap.xml. If it opens and shows a list of links (even if it looks a bit technical), that means it’s working."
 msgstr "Controlla che la tua mappa del sito sia attiva e accessibile. Di solito puoi visitarla a un link come yourdomain.com/sitemap.xml. Se si apre e mostra un elenco di link (anche se sembra un po' tecnico), significa che sta funzionando."
 
-#: inc/api/analyzer.php:666
+#: inc/api/analyzer.php:712
 msgid "If you’ve connected tools like Google Search Console, you can also submit the sitemap there — but that’s optional. The key is to make sure it’s available and up to date so search engines can do their job properly."
 msgstr "Se hai collegato strumenti come Google Search Console, puoi anche inviare la mappa del sito lì, ma è facoltativo. La cosa importante è assicurarsi che sia disponibile e aggiornata affinché i motori di ricerca possano fare il loro lavoro correttamente."
 
@@ -5048,10 +5008,6 @@ msgstr "Tipo di organizzazione."
 #: inc/api/onboarding.php:144
 msgid "Social profiles URLs."
 msgstr "URL dei profili social."
-
-#: build/admin-dashboard/index.js:1
-msgid "SEO Performance"
-msgstr "Prestazioni SEO"
 
 #: build/admin-dashboard/index.js:1
 msgid "No SEO Performance to Show"
@@ -5146,7 +5102,7 @@ msgstr "Ignora i controlli della pagina"
 msgid "Action failed. Please try again."
 msgstr "Azione non riuscita. Riprova."
 
-#: inc/analyzer/post-analyzer.php:207
+#: inc/analyzer/post-analyzer.php:229
 msgid "The page does not contain any subheadings."
 msgstr "La pagina non contiene sottotitoli."
 
@@ -5160,7 +5116,7 @@ msgid "Site does not correctly redirect between www and non-www versions."
 msgstr "Il sito non reindirizza correttamente tra le versioni www e non-www."
 
 #. translators: %s is the list of active plugins
-#: inc/api/analyzer.php:493
+#: inc/api/analyzer.php:539
 #, php-format
 msgid "Another SEO plugin, %s, detected on the site."
 msgstr "Un altro plugin SEO, %s, è stato rilevato sul sito."
@@ -5171,120 +5127,103 @@ msgstr "Un altro plugin SEO, %s, è stato rilevato sul sito."
 msgid "Tools"
 msgstr "Strumenti"
 
-#: inc/api/migrations.php:104
-#: inc/api/migrations.php:157
-msgid "Plugin slug to migrate from (e.g. rankmath)."
-msgstr "Slug del plugin da cui migrare (es. rankmath)."
-
-#: inc/api/migrations.php:110
+#: inc/api/migrations.php:113
 msgid "Post IDs to migrate."
 msgstr "ID dei post da migrare."
 
-#: inc/api/migrations.php:117
-#: inc/api/migrations.php:170
+#: inc/api/migrations.php:120
+#: inc/api/migrations.php:175
 msgid "Whether to clean up source data after import."
 msgstr "Se pulire i dati di origine dopo l'importazione."
 
-#: inc/api/migrations.php:130
-#: inc/api/migrations.php:183
+#: inc/api/migrations.php:133
+#: inc/api/migrations.php:188
 msgid "Page number for pagination."
 msgstr "Numero di pagina per la paginazione."
 
-#: inc/api/migrations.php:135
-msgid "Plugin slug to filter posts by (e.g. rankmath)."
-msgstr "Slug del plugin per filtrare i post (es. rankmath)."
-
-#: inc/api/migrations.php:163
+#: inc/api/migrations.php:168
 msgid "Term IDs to migrate."
 msgstr "ID dei termini da migrare."
 
-#: inc/api/migrations.php:189
-msgid "Plugin slug to filter terms by (e.g. rankmath)."
-msgstr "Slug del plugin per filtrare i termini (es. rankmath)."
-
-#: inc/api/migrations.php:209
-msgid "Plugin slug to migrate global settings from (e.g. rankmath, yoast)."
-msgstr "Slug del plugin da cui migrare le impostazioni globali (es. rankmath, yoast)."
-
-#: inc/api/migrations.php:216
+#: inc/api/migrations.php:223
 msgid "Whether to clean up source global data after import."
 msgstr "Se pulire i dati globali di origine dopo l'importazione."
 
-#: inc/api/migrations.php:234
+#: inc/api/migrations.php:241
 msgid "Plugin slug to deactivate."
 msgstr "Slug del plugin da disattivare."
 
-#: inc/api/migrations.php:303
-#: inc/api/migrations.php:329
+#: inc/api/migrations.php:310
+#: inc/api/migrations.php:336
 msgid "Invalid importer methods."
 msgstr "Metodi di importazione non validi."
 
-#: inc/api/migrations.php:377
+#: inc/api/migrations.php:387
 msgid "Invalid response from importer."
 msgstr "Risposta non valida dall'importatore."
 
 #. translators: 1: import status, 2: plugin name
-#: inc/api/migrations.php:395
+#: inc/api/migrations.php:405
 #, php-format
 msgid "Global settings %1$s from %2$s."
 msgstr "Impostazioni globali %1$s da %2$s."
 
-#: inc/api/migrations.php:396
+#: inc/api/migrations.php:406
 msgid "imported successfully"
 msgstr "importato con successo"
 
-#: inc/api/migrations.php:396
+#: inc/api/migrations.php:406
 msgid "failed to import"
 msgstr "importazione fallita"
 
-#: inc/api/migrations.php:475
+#: inc/api/migrations.php:485
 msgid "No public taxonomies found."
 msgstr "Nessuna tassonomia pubblica trovata."
 
-#: inc/api/migrations.php:595
+#: inc/api/migrations.php:610
 msgid "You do not have permission to deactivate plugins."
 msgstr "Non hai il permesso di disattivare i plugin."
 
-#: inc/api/migrations.php:601
+#: inc/api/migrations.php:616
 msgid "Plugin not found."
 msgstr "Plugin non trovato."
 
-#: inc/api/migrations.php:605
+#: inc/api/migrations.php:620
 msgid "Plugin is already inactive."
 msgstr "Il plugin è già inattivo."
 
-#: inc/api/migrations.php:613
+#: inc/api/migrations.php:628
 msgid "Plugin deactivated successfully."
 msgstr "Plugin disattivato con successo."
 
-#: inc/api/migrations.php:1013
+#: inc/api/migrations.php:1031
 msgid "Invalid plugin slug specified."
 msgstr "Slug del plugin specificato non valido."
 
-#: inc/api/migrations.php:1112
+#: inc/api/migrations.php:1132
 msgid "No data found for this item."
 msgstr "Nessun dato trovato per questo elemento."
 
-#: inc/api/migrations.php:1118
+#: inc/api/migrations.php:1138
 msgid "Detection failed."
 msgstr "Rilevamento fallito."
 
-#: inc/api/migrations.php:1125
+#: inc/api/migrations.php:1145
 msgid "Invalid import response."
 msgstr "Risposta di importazione non valida."
 
-#: inc/api/migrations.php:1134
+#: inc/api/migrations.php:1154
 msgid "Import failed."
 msgstr "Importazione fallita."
 
 #. translators: %s: error message.
-#: inc/api/migrations.php:1139
+#: inc/api/migrations.php:1159
 #, php-format
 msgid "Error: %s"
 msgstr "Errore: %s"
 
 #. translators: 1: imported count, 2: total count, 3: item type, 4: plugin name.
-#: inc/api/migrations.php:1182
+#: inc/api/migrations.php:1202
 #, php-format
 msgid "Imported %1$d of %2$d %3$s from %4$s."
 msgstr "Importati %1$d di %2$d %3$s da %4$s."
@@ -5356,185 +5295,198 @@ msgid "Failed to update SureRank settings for term ID %1$s. Error: %2$s"
 msgstr "Aggiornamento delle impostazioni SureRank fallito per il termine ID %1$s. Errore: %2$s"
 
 #. translators: %d: term ID
-#: inc/importers/importer-utils.php:481
+#: inc/importers/importer-utils.php:478
 #, php-format
 msgid "Invalid Term ID %d."
 msgstr "ID termine non valido %d."
 
 #. translators: %d: post ID
-#: inc/importers/importer-utils.php:486
+#: inc/importers/importer-utils.php:483
 #, php-format
 msgid "Invalid Post ID %d."
 msgstr "ID post non valido %d."
 
 #. translators: %d: term ID.
-#: inc/importers/rank-math.php:57
+#: inc/importers/rankmath/rank-math.php:78
 #, php-format
 msgid "RankMath data detected for term %d."
 msgstr "Dati RankMath rilevati per il termine %d."
 
 #. translators: %d: term ID.
-#: inc/importers/rank-math.php:69
+#: inc/importers/rankmath/rank-math.php:90
 #, php-format
 msgid "No RankMath data found for term %d."
 msgstr "Nessun dato RankMath trovato per il termine %d."
 
-#: inc/importers/rank-math.php:145
+#: inc/importers/rankmath/rank-math.php:166
 msgid "No RankMath global settings found to import."
 msgstr "Nessuna impostazione globale RankMath da importare."
 
-#: inc/importers/rank-math.php:164
+#: inc/importers/rankmath/rank-math.php:185
 msgid "RankMath global settings imported successfully."
 msgstr "Impostazioni globali RankMath importate con successo."
 
 #. translators: %s: error message.
-#: inc/importers/rank-math.php:171
+#: inc/importers/rankmath/rank-math.php:192
 #, php-format
 msgid "Error importing RankMath global settings: %s"
 msgstr "Errore durante l'importazione delle impostazioni globali RankMath: %s"
 
 #. translators: %d: ID, %s: type.
-#: inc/importers/rank-math.php:239
+#: inc/importers/rankmath/rank-math.php:260
 #, php-format
 msgid "No meta-robots settings to import for %1$s %2$d."
 msgstr "Nessuna impostazione meta-robots da importare per %1$s %2$d."
 
 #. translators: %d: ID, %s: type.
-#: inc/importers/rank-math.php:254
+#: inc/importers/rankmath/rank-math.php:275
 #, php-format
 msgid "Meta-robots imported for %1$s %2$d."
 msgstr "Meta-robots importati per %1$s %2$d."
 
 #. translators: 1: ID, 2: type, 3: error message.
-#: inc/importers/rank-math.php:264
+#: inc/importers/rankmath/rank-math.php:285
 #, php-format
 msgid "Error importing meta-robots for %2$s %1$d: %3$s"
 msgstr "Errore durante l'importazione dei meta-robots per %2$s %1$d: %3$s"
 
 #. translators: %d: ID, %s: type.
-#: inc/importers/rank-math.php:324
+#: inc/importers/rankmath/rank-math.php:345
 #, php-format
 msgid "General settings imported for %1$s %2$d."
 msgstr "Impostazioni generali importate per %1$s %2$d."
 
 #. translators: %d: ID, %s: type.
-#: inc/importers/rank-math.php:335
+#: inc/importers/rankmath/rank-math.php:356
 #, php-format
 msgid "No general settings to import for %1$s %2$d."
 msgstr "Nessuna impostazione generale da importare per %1$s %2$d."
 
 #. translators: %d: ID, %s: type.
-#: inc/importers/rank-math.php:360
+#: inc/importers/rankmath/rank-math.php:381
 #, php-format
 msgid "Social metadata imported for %1$s %2$d."
 msgstr "Metadati social importati per %1$s %2$d."
 
 #. translators: %d: ID, %s: type.
-#: inc/importers/rank-math.php:371
+#: inc/importers/rankmath/rank-math.php:392
 #, php-format
 msgid "No social metadata to import for %1$s %2$d."
 msgstr "Nessun metadato social da importare per %1$s %2$d."
 
 #. translators: %d: term ID.
-#: inc/importers/yoast.php:65
+#: inc/importers/seopress/seopress.php:101
+#: inc/importers/yoast/yoast.php:85
 #, php-format
 msgid "Invalid term ID %d."
 msgstr "ID termine non valido %d."
 
 #. translators: %d: term ID.
-#: inc/importers/yoast.php:89
+#: inc/importers/yoast/yoast.php:109
 #, php-format
 msgid "Yoast SEO data detected for term %d."
 msgstr "Dati Yoast SEO rilevati per il termine %d."
 
 #. translators: %d: term ID.
-#: inc/importers/yoast.php:101
+#: inc/importers/yoast/yoast.php:121
 #, php-format
 msgid "No Yoast SEO data found for term %d."
 msgstr "Nessun dato Yoast SEO trovato per il termine %d."
 
 #. translators: %d: post ID.
-#: inc/importers/yoast.php:124
+#: inc/importers/seopress/seopress.php:163
+#: inc/importers/yoast/yoast.php:144
 #, php-format
 msgid "Meta-robots imported for post %d."
 msgstr "Meta-robots importati per il post %d."
 
 #. translators: %d: post ID, %s: error message.
-#: inc/importers/yoast.php:133
+#: inc/importers/seopress/seopress.php:172
+#: inc/importers/yoast/yoast.php:153
 #, php-format
 msgid "Error importing meta-robots for post %1$d: %2$s"
 msgstr "Errore durante l'importazione dei meta-robots per il post %1$d: %2$s"
 
 #. translators: %d: term ID.
-#: inc/importers/yoast.php:166
+#: inc/importers/seopress/seopress.php:196
+#: inc/importers/yoast/yoast.php:186
 #, php-format
 msgid "Meta-robots imported for term %d."
 msgstr "Meta-robots importati per il termine %d."
 
 #. translators: %d: term ID, %s: error message.
-#: inc/importers/yoast.php:175
+#: inc/importers/seopress/seopress.php:205
+#: inc/importers/yoast/yoast.php:195
 #, php-format
 msgid "Error importing meta-robots for term %1$d: %2$s"
 msgstr "Errore durante l'importazione dei meta-robots per il termine %1$d: %2$s"
 
 #. translators: %d: post ID.
-#: inc/importers/yoast.php:199
+#: inc/importers/seopress/seopress.php:229
+#: inc/importers/yoast/yoast.php:219
 #, php-format
 msgid "General settings imported for post %d."
 msgstr "Impostazioni generali importate per il post %d."
 
 #. translators: %d: post ID.
-#: inc/importers/yoast.php:199
+#: inc/importers/seopress/seopress.php:229
+#: inc/importers/yoast/yoast.php:219
 #, php-format
 msgid "No general settings to import for post %d."
 msgstr "Nessuna impostazione generale da importare per il post %d."
 
 #. translators: %d: term ID.
-#: inc/importers/yoast.php:227
+#: inc/importers/seopress/seopress.php:256
+#: inc/importers/yoast/yoast.php:247
 #, php-format
 msgid "General settings imported for term %d."
 msgstr "Impostazioni generali importate per il termine %d."
 
 #. translators: %d: term ID.
-#: inc/importers/yoast.php:227
+#: inc/importers/seopress/seopress.php:256
+#: inc/importers/yoast/yoast.php:247
 #, php-format
 msgid "No general settings to import for term %d."
 msgstr "Nessuna impostazione generale da importare per il termine %d."
 
 #. translators: %d: post ID.
-#: inc/importers/yoast.php:257
+#: inc/importers/seopress/seopress.php:279
+#: inc/importers/yoast/yoast.php:272
 #, php-format
 msgid "Social metadata imported for post %d."
 msgstr "Metadati social importati per il post %d."
 
 #. translators: %d: post ID.
-#: inc/importers/yoast.php:257
+#: inc/importers/seopress/seopress.php:279
+#: inc/importers/yoast/yoast.php:272
 #, php-format
 msgid "No social metadata to import for post %d."
 msgstr "Nessun metadato social da importare per il post %d."
 
-#. translators: %d: post ID.
-#: inc/importers/yoast.php:286
+#. translators: %d: term ID.
+#: inc/importers/seopress/seopress.php:302
+#: inc/importers/yoast/yoast.php:296
 #, php-format
 msgid "Social metadata imported for term %d."
 msgstr "Metadati social importati per il termine %d."
 
-#. translators: %d: post ID.
-#: inc/importers/yoast.php:286
+#. translators: %d: term ID.
+#: inc/importers/seopress/seopress.php:302
+#: inc/importers/yoast/yoast.php:296
 #, php-format
 msgid "No social metadata to import for term %d."
 msgstr "Nessun metadato social da importare per il termine %d."
 
-#: inc/importers/yoast.php:317
+#: inc/importers/yoast/yoast.php:327
 msgid "No Yoast SEO global settings found to import."
 msgstr "Nessuna impostazione globale di Yoast SEO trovata da importare."
 
-#: inc/importers/yoast.php:334
+#: inc/importers/yoast/yoast.php:344
 msgid "Yoast SEO global settings imported successfully."
 msgstr "Impostazioni globali di Yoast SEO importate con successo."
 
 #. translators: %s: error message.
-#: inc/importers/yoast.php:341
+#: inc/importers/yoast/yoast.php:351
 #, php-format
 msgid "Error importing Yoast SEO global settings: %s"
 msgstr "Errore durante l'importazione delle impostazioni globali di Yoast SEO: %s"
@@ -5586,10 +5538,6 @@ msgstr "Errore durante il caricamento dei controlli SEO"
 #: build/seo-popup/index.js:1
 msgid "Enter your focus keyword"
 msgstr "Inserisci la tua parola chiave principale"
-
-#: build/seo-popup/index.js:1
-msgid "Upgrade to Pro"
-msgstr "Aggiorna a Pro"
 
 #: build/seo-popup/index.js:1
 msgid "Optimize"
@@ -5769,6 +5717,7 @@ msgstr "Elaborazione…"
 msgid "Importing SEO Settings from"
 msgstr "Importazione delle impostazioni SEO da"
 
+#: inc/import-export/settings-exporter.php:137
 #: build/admin-dashboard/index.js:1
 #: build/admin-onboarding/index.js:1
 msgid "Global Settings"
@@ -5796,7 +5745,7 @@ msgid "Done"
 msgstr "Fatto"
 
 #: inc/analyzer/utils.php:243
-#: inc/api/analyzer.php:1274
+#: inc/api/analyzer.php:1325
 msgid "The link is broken."
 msgstr "Il link è rotto."
 
@@ -5842,64 +5791,41 @@ msgstr "Perché questo link è rotto?"
 msgid "Status:"
 msgstr "Stato:"
 
+#: build/elementor/index.js:1
 #: build/seo-popup/index.js:1
 msgid "Failed to check link"
 msgstr "Impossibile verificare il link"
 
-#: inc/admin/bulk-actions.php:68
+#: inc/admin/bulk-actions.php:202
 msgid "SureRank Settings"
 msgstr "Impostazioni SureRank"
 
-#: inc/admin/bulk-actions.php:69
+#: inc/admin/bulk-actions.php:203
 msgid "Set to index"
 msgstr "Imposta su index"
 
-#: inc/admin/bulk-actions.php:70
+#: inc/admin/bulk-actions.php:204
 msgid "Set to noindex"
 msgstr "Imposta su noindex"
 
-#: inc/admin/bulk-actions.php:71
+#: inc/admin/bulk-actions.php:205
 msgid "Set to follow"
 msgstr "Imposta su follow"
 
-#: inc/admin/bulk-actions.php:72
+#: inc/admin/bulk-actions.php:206
 msgid "Set to nofollow"
 msgstr "Imposta su nofollow"
 
-#: inc/admin/bulk-actions.php:73
+#: inc/admin/bulk-actions.php:207
 msgid "Set to archive"
 msgstr "Imposta su archive"
 
-#: inc/admin/bulk-actions.php:74
+#: inc/admin/bulk-actions.php:208
 msgid "Set to noarchive"
 msgstr "Imposta su noarchive"
 
-#: inc/admin/bulk-actions.php:170
-msgid "set to index"
-msgstr "imposta su index"
-
-#: inc/admin/bulk-actions.php:171
-msgid "set to noindex"
-msgstr "imposta su noindex"
-
-#: inc/admin/bulk-actions.php:172
-msgid "set to follow"
-msgstr "imposta su follow"
-
-#: inc/admin/bulk-actions.php:173
-msgid "set to nofollow"
-msgstr "imposta su nofollow"
-
-#: inc/admin/bulk-actions.php:174
-msgid "set to archive"
-msgstr "imposta su archive"
-
-#: inc/admin/bulk-actions.php:175
-msgid "set to noarchive"
-msgstr "imposta su noarchive"
-
 #. translators: %1$d: number of items updated, %2$s: action performed
-#: inc/admin/bulk-actions.php:186
+#: inc/admin/bulk-actions.php:171
 #, php-format
 msgid "%1$d item %2$s."
 msgid_plural "%1$d items %2$s."
@@ -5928,8 +5854,8 @@ msgstr "No Follow -"
 msgid "No Archive -"
 msgstr "No Archive -"
 
-#: inc/admin/seo-bar.php:113
-#: inc/admin/seo-bar.php:133
+#: inc/admin/seo-bar.php:118
+#: inc/admin/seo-bar.php:138
 #: build/admin-seo-bar/index.js:1
 msgid "SEO Checks"
 msgstr "Controlli SEO"
@@ -5939,157 +5865,157 @@ msgid "You can do this by reviewing your page's SEO settings, your site's global
 msgstr "Puoi farlo revisionando le impostazioni SEO della tua pagina, le impostazioni di visibilità globale del sito o le impostazioni avanzate della homepage nel plugin SureRank."
 
 #. translators: %s: Error message from export failure
-#: inc/api/import-export-settings.php:99
+#: inc/api/import-export-settings.php:98
 #, php-format
 msgid "Export failed: %s"
 msgstr "Esportazione fallita: %s"
 
 #. translators: %s: Error message from import operation
-#: inc/api/import-export-settings.php:135
+#: inc/api/import-export-settings.php:140
 #, php-format
 msgid "Import failed: %s"
 msgstr "Importazione fallita: %s"
 
-#: inc/api/migrations.php:253
+#: inc/api/migrations.php:260
 msgid "Plugin slug that was migrated from."
 msgstr "Slug del plugin da cui è stato migrato."
 
 #. translators: %s: importer class name
 #. translators: %s: importer class name.
-#: inc/api/migrations.php:364
-#: inc/api/migrations.php:1030
+#: inc/api/migrations.php:371
+#: inc/api/migrations.php:1048
 #, php-format
 msgid "Invalid importer class: %s does not implement Importer."
 msgstr "Classe di importatore non valida: %s non implementa Importer."
 
-#: inc/api/migrations.php:627
+#: inc/api/migrations.php:642
 msgid "Invalid plugin slug."
 msgstr "Slug del plugin non valido."
 
 #. translators: %s: plugin slug.
-#: inc/api/migrations.php:637
+#: inc/api/migrations.php:652
 #, php-format
 msgid "Migration from %s marked as completed successfully."
 msgstr "Migrazione da %s contrassegnata come completata con successo."
 
-#: inc/api/migrations.php:737
+#: inc/api/migrations.php:752
 msgid "WP Rocket"
 msgstr "WP Rocket"
 
-#: inc/api/migrations.php:743
+#: inc/api/migrations.php:758
 msgid "FlyingPress"
 msgstr "FlyingPress"
 
-#: inc/api/migrations.php:749
+#: inc/api/migrations.php:764
 msgid "NitroPack"
 msgstr "NitroPack"
 
-#: inc/api/migrations.php:755
+#: inc/api/migrations.php:770
 msgid "WP-Optimize Premium"
 msgstr "WP-Optimize Premium"
 
-#: inc/api/migrations.php:761
+#: inc/api/migrations.php:776
 msgid "Swift Performance"
 msgstr "Swift Performance"
 
-#: inc/api/migrations.php:769
+#: inc/api/migrations.php:784
 msgid "LiteSpeed Cache"
 msgstr "LiteSpeed Cache"
 
-#: inc/api/migrations.php:775
+#: inc/api/migrations.php:790
 msgid "W3 Total Cache"
 msgstr "W3 Total Cache"
 
-#: inc/api/migrations.php:781
+#: inc/api/migrations.php:796
 msgid "WP Super Cache"
 msgstr "WP Super Cache"
 
-#: inc/api/migrations.php:787
+#: inc/api/migrations.php:802
 msgid "WP Fastest Cache"
 msgstr "WP Fastest Cache"
 
-#: inc/api/migrations.php:793
+#: inc/api/migrations.php:808
 msgid "WP-Optimize"
 msgstr "WP-Optimize"
 
-#: inc/api/migrations.php:799
+#: inc/api/migrations.php:814
 msgid "Breeze"
 msgstr "Breeze"
 
-#: inc/api/migrations.php:805
+#: inc/api/migrations.php:820
 msgid "Cache Enabler"
 msgstr "Cache Enabler"
 
-#: inc/api/migrations.php:811
+#: inc/api/migrations.php:826
 msgid "Comet Cache"
 msgstr "Comet Cache"
 
-#: inc/api/migrations.php:817
+#: inc/api/migrations.php:832
 msgid "Swift Performance Lite"
 msgstr "Swift Performance Lite"
 
-#: inc/api/migrations.php:825
+#: inc/api/migrations.php:840
 msgid "Redis Object Cache"
 msgstr "Redis Object Cache"
 
-#: inc/api/migrations.php:833
+#: inc/api/migrations.php:848
 msgid "Hummingbird Performance"
 msgstr "Hummingbird Performance"
 
-#: inc/api/migrations.php:839
+#: inc/api/migrations.php:854
 msgid "Autoptimize"
 msgstr "Autoptimize"
 
-#: inc/api/migrations.php:845
+#: inc/api/migrations.php:860
 msgid "SiteGround Speed Optimizer"
 msgstr "SiteGround Speed Optimizer"
 
-#: inc/api/migrations.php:851
+#: inc/api/migrations.php:866
 msgid "Cloudflare"
 msgstr "Cloudflare"
 
-#: inc/api/migrations.php:857
+#: inc/api/migrations.php:872
 msgid "Hyper Cache"
 msgstr "Hyper Cache"
 
-#: inc/api/migrations.php:863
+#: inc/api/migrations.php:878
 msgid "Perfmatters"
 msgstr "Perfmatters"
 
-#: inc/api/migrations.php:871
+#: inc/api/migrations.php:886
 msgid "SpeedyCache"
 msgstr "SpeedyCache"
 
-#: inc/api/migrations.php:877
+#: inc/api/migrations.php:892
 msgid "Docket Cache"
 msgstr "Docket Cache"
 
-#: inc/api/migrations.php:883
+#: inc/api/migrations.php:898
 msgid "10Web Booster"
 msgstr "10Web Booster"
 
-#: inc/api/migrations.php:889
+#: inc/api/migrations.php:904
 msgid "Super Page Cache"
 msgstr "Super Page Cache"
 
-#: inc/api/migrations.php:895
+#: inc/api/migrations.php:910
 msgid "WP REST Cache"
 msgstr "WP REST Cache"
 
-#: inc/api/migrations.php:901
+#: inc/api/migrations.php:916
 msgid "Cache Control"
 msgstr "Cache Control"
 
-#: inc/api/migrations.php:909
+#: inc/api/migrations.php:924
 msgid "Aruba HiSpeed Cache"
 msgstr "Aruba HiSpeed Cache"
 
-#: inc/api/migrations.php:915
+#: inc/api/migrations.php:930
 msgid "atec Cache APCu"
 msgstr "atec Cache APCu"
 
 #. translators: 1: detection method, 2: detection value
-#: inc/api/migrations.php:951
+#: inc/api/migrations.php:966
 #, php-format
 msgid "Detected via %1$s: %2$s"
 msgstr "Rilevato tramite %1$s: %2$s"
@@ -6156,319 +6082,171 @@ msgstr "Avvio della generazione della sitemap tramite cron job."
 msgid "Sitemap generation cron job completed."
 msgstr "Il cron job di generazione della sitemap è stato completato."
 
-#: inc/import-export/settings-exporter.php:134
+#: inc/import-export/settings-exporter.php:38
 msgid "No categories specified for export."
 msgstr "Nessuna categoria specificata per l'esportazione."
 
-#: inc/import-export/settings-exporter.php:163
+#: inc/import-export/settings-exporter.php:63
 msgid "No settings found to export for the selected categories."
 msgstr "Nessuna impostazione trovata da esportare per le categorie selezionate."
 
 #. translators: %d: number of categories exported
-#: inc/import-export/settings-exporter.php:171
+#: inc/import-export/settings-exporter.php:71
 #, php-format
 msgid "Successfully exported settings for %d categories."
 msgstr "Impostazioni esportate con successo per %d categorie."
 
-#: inc/import-export/settings-exporter.php:227
-msgid "General Settings"
-msgstr "Impostazioni Generali"
-
-#: inc/import-export/settings-exporter.php:228
-msgid "Advanced Settings"
-msgstr "Impostazioni Avanzate"
-
-#: inc/import-export/settings-exporter.php:229
-msgid "Social Media Settings"
-msgstr "Impostazioni Social Media"
-
-#: inc/import-export/settings-exporter.php:230
+#: inc/import-export/settings-exporter.php:138
 msgid "Schema Settings"
 msgstr "Impostazioni Schema"
 
-#: inc/import-export/settings-exporter.php:231
+#: inc/import-export/settings-exporter.php:139
 msgid "Required Resources"
 msgstr "Risorse Necessarie"
 
-#: inc/import-export/settings-exporter.php:293
-#: inc/import-export/utils.php:443
+#: inc/import-export/utils.php:383
 msgid "Invalid image URL."
 msgstr "URL immagine non valido."
 
-#: inc/import-export/settings-exporter.php:319
-msgid "Invalid image format."
-msgstr "Formato immagine non valido."
-
-#: inc/import-export/settings-exporter.php:340
-msgid "Image converted to base64 successfully."
-msgstr "Immagine convertita in base64 con successo."
-
-#. translators: %s: Error message from wp_remote_get
-#: inc/import-export/settings-exporter.php:368
-#, php-format
-msgid "Failed to fetch image: %s"
-msgstr "Impossibile recuperare l'immagine: %s"
-
-#. translators: %d: HTTP response status code
-#: inc/import-export/settings-exporter.php:376
-#, php-format
-msgid "Failed to fetch image. HTTP status: %d"
-msgstr "Impossibile recuperare l'immagine. Stato HTTP: %d"
-
-#: inc/import-export/settings-exporter.php:383
-msgid "Fetched image is empty."
-msgstr "L'immagine recuperata è vuota."
-
-#: inc/import-export/settings-exporter.php:414
-msgid "Image URL is not in uploads directory."
-msgstr "L'URL dell'immagine non si trova nella directory uploads."
-
-#: inc/import-export/settings-exporter.php:423
-msgid "Image file does not exist."
-msgstr "Il file immagine non esiste."
-
-#: inc/import-export/settings-exporter.php:429
-msgid "Image file is not readable."
-msgstr "Il file immagine non è leggibile."
-
-#: inc/import-export/settings-exporter.php:437
-msgid "Failed to read image file."
-msgstr "Impossibile leggere il file immagine."
-
-#. translators: %s: Category name that was skipped during import
-#: inc/import-export/settings-importer.php:149
+#. translators: %s: Category name.
+#: inc/import-export/settings-importer.php:164
 #, php-format
 msgid "Skipped invalid category: %s"
 msgstr "Saltato categoria non valida: %s"
 
-#. translators: %s: Category name with no valid setting keys
-#: inc/import-export/settings-importer.php:181
-#, php-format
-msgid "No valid setting keys found for category: %s"
-msgstr "Nessuna chiave di impostazione valida trovata per la categoria: %s"
-
-#. translators: %s: Option name that was skipped during import
-#: inc/import-export/settings-importer.php:196
-#, php-format
-msgid "Skipped invalid option: %s"
-msgstr "Saltato opzione non valida: %s"
-
-#. translators: %s: Option name that was skipped because it already exists
-#: inc/import-export/settings-importer.php:205
-#, php-format
-msgid "Skipped existing option: %s"
-msgstr "Saltata opzione già esistente: %s"
-
-#. translators: %s: Setting key name for which an image was downloaded and processed
-#: inc/import-export/settings-importer.php:221
-#, php-format
-msgid "Downloaded and processed image for: %s"
-msgstr "Immagine scaricata e processata per: %s"
-
-#: inc/import-export/settings-importer.php:260
-msgid "Failed to save imported settings to database."
-msgstr "Impossibile salvare le impostazioni importate nel database."
-
 #. translators: %d: Number of settings that were successfully imported
-#: inc/import-export/settings-importer.php:331
+#: inc/import-export/settings-importer.php:256
 #, php-format
 msgid "Successfully imported %d settings."
 msgstr "Importate con successo %d impostazioni."
 
-#: inc/import-export/settings-importer.php:335
+#: inc/import-export/settings-importer.php:259
 msgid "No settings were imported."
 msgstr "Nessuna impostazione importata."
 
-#: inc/import-export/utils.php:161
+#: inc/import-export/utils.php:110
 msgid "Invalid file data."
 msgstr "Dati del file non validi."
 
-#: inc/import-export/utils.php:162
+#: inc/import-export/utils.php:111
 msgid "File data must be an array."
 msgstr "I dati del file devono essere un array."
 
-#: inc/import-export/utils.php:171
+#: inc/import-export/utils.php:120
 msgid "The uploaded file exceeds the maximum file size."
 msgstr "Il file caricato supera la dimensione massima consentita."
 
-#: inc/import-export/utils.php:174
+#: inc/import-export/utils.php:123
 msgid "The uploaded file was only partially uploaded."
 msgstr "Il file caricato è stato parzialmente caricato."
 
-#: inc/import-export/utils.php:177
+#: inc/import-export/utils.php:126
 msgid "No file was uploaded."
 msgstr "Nessun file è stato caricato."
 
-#: inc/import-export/utils.php:180
+#: inc/import-export/utils.php:129
 msgid "File upload failed."
 msgstr "Caricamento del file fallito."
 
-#: inc/import-export/utils.php:186
+#: inc/import-export/utils.php:135
 msgid "File name is missing."
 msgstr "Manca il nome del file."
 
-#: inc/import-export/utils.php:190
+#: inc/import-export/utils.php:139
 msgid "Temporary file path is missing."
 msgstr "Manca il percorso temporaneo del file."
 
-#: inc/import-export/utils.php:197
+#: inc/import-export/utils.php:146
 msgid "Only JSON files are allowed."
 msgstr "Sono consentiti solo file JSON."
 
 #. translators: %s: Maximum file size limit
-#: inc/import-export/utils.php:206
+#: inc/import-export/utils.php:155
 #, php-format
 msgid "File size exceeds maximum limit of %s."
 msgstr "La dimensione del file supera il limite massimo di %s."
 
-#: inc/import-export/utils.php:214
+#: inc/import-export/utils.php:163
 msgid "File validation failed."
 msgstr "Validazione del file fallita."
 
-#: inc/import-export/utils.php:221
+#: inc/import-export/utils.php:170
 msgid "File is valid."
 msgstr "Il file è valido."
 
-#: inc/import-export/utils.php:235
+#: inc/import-export/utils.php:184
 msgid "Invalid JSON data."
 msgstr "Dati JSON non validi."
 
-#: inc/import-export/utils.php:236
+#: inc/import-export/utils.php:185
 msgid "JSON data must be a non-empty string."
 msgstr "I dati JSON devono essere una stringa non vuota."
 
-#: inc/import-export/utils.php:245
+#: inc/import-export/utils.php:194
 msgid "Invalid JSON format."
 msgstr "Formato JSON non valido."
 
-#: inc/import-export/utils.php:252
+#: inc/import-export/utils.php:201
 msgid "JSON is valid."
 msgstr "JSON valido."
 
-#: inc/import-export/utils.php:272
+#: inc/import-export/utils.php:221
 msgid "Invalid settings data format."
 msgstr "Formato dei dati delle impostazioni non valido."
 
-#: inc/import-export/utils.php:273
+#: inc/import-export/utils.php:222
 msgid "Settings data must be an array."
 msgstr "I dati delle impostazioni devono essere un array."
 
-#: inc/import-export/utils.php:279
+#: inc/import-export/utils.php:228
 msgid "Invalid plugin identifier. This file does not contain SureRank settings."
 msgstr "Identificatore del plugin non valido. Questo file non contiene impostazioni di SureRank."
 
-#: inc/import-export/utils.php:283
+#: inc/import-export/utils.php:232
 msgid "Missing or invalid settings data."
 msgstr "Dati delle impostazioni mancanti o non validi."
 
-#: inc/import-export/utils.php:297
+#: inc/import-export/utils.php:246
 msgid "Import data validation failed."
 msgstr "Validazione dei dati di importazione fallita."
 
-#: inc/import-export/utils.php:304
+#: inc/import-export/utils.php:253
 msgid "Import data is valid."
 msgstr "Dati di importazione validi."
 
-#: inc/import-export/utils.php:319
+#: inc/import-export/utils.php:268
 msgid "Version compatible."
 msgstr "Versione compatibile."
 
-#: inc/import-export/utils.php:380
+#: inc/import-export/utils.php:329
 msgid "Invalid file path."
 msgstr "Percorso del file non valido."
 
-#: inc/import-export/utils.php:386
+#: inc/import-export/utils.php:335
 msgid "File does not exist."
 msgstr "Il file non esiste."
 
-#: inc/import-export/utils.php:392
+#: inc/import-export/utils.php:341
 msgid "File is not readable."
 msgstr "Il file non è leggibile."
 
-#: inc/import-export/utils.php:400
+#: inc/import-export/utils.php:349
 msgid "Failed to read file content."
 msgstr "Impossibile leggere il contenuto del file."
 
-#: inc/import-export/utils.php:450
-#: inc/import-export/utils.php:830
-msgid "WordPress media functions are not available."
-msgstr "Le funzioni media di WordPress non sono disponibili."
-
-#. translators: %s: Upload directory error message
-#: inc/import-export/utils.php:459
-#: inc/import-export/utils.php:839
-#, php-format
-msgid "Upload directory error: %s"
-msgstr "Errore nella directory di upload: %s"
-
-#. translators: %s: Error message from wp_remote_get
-#: inc/import-export/utils.php:475
+#. translators: %s: Error message from download_url
+#: inc/import-export/utils.php:405
 #, php-format
 msgid "Failed to download image: %s"
 msgstr "Impossibile scaricare l'immagine: %s"
 
-#. translators: %d: HTTP response status code
-#: inc/import-export/utils.php:483
-#, php-format
-msgid "Failed to download image. HTTP status: %d"
-msgstr "Impossibile scaricare l'immagine. Stato HTTP: %d"
-
-#: inc/import-export/utils.php:490
-msgid "Downloaded image is empty."
-msgstr "L'immagine scaricata è vuota."
-
-#: inc/import-export/utils.php:502
-msgid "Invalid image URL format."
-msgstr "Formato URL immagine non valido."
-
-#: inc/import-export/utils.php:521
-msgid "Using existing downloaded image from media library."
-msgstr "Utilizzo dell'immagine scaricata esistente dalla libreria media."
-
-#: inc/import-export/utils.php:542
-msgid "Failed to save downloaded image."
-msgstr "Impossibile salvare l'immagine scaricata."
-
-#: inc/import-export/utils.php:563
-#: inc/import-export/utils.php:963
-msgid "Failed to create attachment."
-msgstr "Impossibile creare l'allegato."
-
-#. translators: %s: Error message from attachment creation
-#: inc/import-export/utils.php:566
-#: inc/import-export/utils.php:966
-#, php-format
-msgid "Failed to create attachment: %s"
-msgstr "Impossibile creare l'allegato: %s"
-
-#: inc/import-export/utils.php:582
-#: inc/import-export/utils.php:989
+#: inc/import-export/utils.php:429
 msgid "Failed to get attachment URL."
 msgstr "Impossibile ottenere l'URL dell'allegato."
 
-#: inc/import-export/utils.php:594
+#: inc/import-export/utils.php:444
 msgid "Image downloaded and saved successfully."
 msgstr "Immagine scaricata e salvata con successo."
-
-#: inc/import-export/utils.php:823
-msgid "Invalid base64 image data format."
-msgstr "Formato dati immagine base64 non valido."
-
-#: inc/import-export/utils.php:877
-msgid "Failed to decode base64 image data."
-msgstr "Impossibile decodificare i dati immagine base64."
-
-#: inc/import-export/utils.php:897
-msgid "Using existing image from media library."
-msgstr "Utilizzo dell'immagine esistente dalla libreria media."
-
-#: inc/import-export/utils.php:939
-msgid "Failed to save image from base64 data."
-msgstr "Impossibile salvare l'immagine dai dati base64."
-
-#: inc/import-export/utils.php:1001
-msgid "Image saved from base64 data successfully."
-msgstr "Immagine salvata dai dati base64 con successo."
 
 #: inc/meta-variables/post.php:92
 msgid "Archive Title"
@@ -6664,3 +6442,600 @@ msgstr "Dimensione del logo raccomandata 112 X 112 o superiore, formato PNG / JP
 #: build/seo-popup/index.js:1
 msgid "Click to update Facebook's share preview cache. This will update the preview with the latest content."
 msgstr "Clicca per aggiornare la cache dell'anteprima di condivisione di Facebook. Questo aggiornerà l'anteprima con i contenuti più recenti."
+
+#. Plugin Name of the plugin
+#: surerank.php
+msgid "SureRank SEO"
+msgstr "SureRank SEO"
+
+#. translators: %s: list of plugin slugs
+#: inc/api/migrations.php:107
+#: inc/api/migrations.php:162
+#, php-format
+msgid "Plugin slug to migrate from (e.g. %s)."
+msgstr "Slug del plugin da migrare da (ad esempio %s)."
+
+#. translators: %s: list of plugin slugs
+#: inc/api/migrations.php:139
+#, php-format
+msgid "Plugin slug to filter posts by (e.g. %s)."
+msgstr "Slug del plugin per filtrare i post (ad esempio %s)."
+
+#. translators: %s: list of plugin slugs
+#: inc/api/migrations.php:195
+#, php-format
+msgid "Plugin slug to filter terms by (e.g. %s)."
+msgstr "Slug del plugin per filtrare i termini (ad esempio %s)."
+
+#. translators: %s: list of plugin slugs
+#: inc/api/migrations.php:216
+#, php-format
+msgid "Plugin slug to migrate global settings from (e.g. %s)."
+msgstr "Slug del plugin per migrare le impostazioni globali da (ad esempio %s)."
+
+#: inc/import-export/settings-importer.php:155
+#: inc/import-export/settings-importer.php:184
+msgid "No settings found to import."
+msgstr "Nessuna impostazione trovata da importare."
+
+#: inc/import-export/settings-importer.php:197
+msgid "Failed to save settings to database."
+msgstr "Impossibile salvare le impostazioni nel database."
+
+#. translators: %s: Error message from media_handle_sideload
+#: inc/import-export/utils.php:417
+#, php-format
+msgid "Failed to save image: %s"
+msgstr "Impossibile salvare l'immagine: %s"
+
+#. translators: %d: post ID.
+#: inc/importers/seopress/seopress.php:67
+#, php-format
+msgid "SEOPress data detected for post %d."
+msgstr "Dati SEOPress rilevati per il post %d."
+
+#. translators: %d: post ID.
+#: inc/importers/seopress/seopress.php:79
+#, php-format
+msgid "No SEOPress data found for post %d."
+msgstr "Nessun dato SEOPress trovato per il post %d."
+
+#. translators: %d: term ID.
+#: inc/importers/seopress/seopress.php:128
+#, php-format
+msgid "SEOPress data detected for term %d."
+msgstr "Dati SEOPress rilevati per il termine %d."
+
+#. translators: %d: term ID.
+#: inc/importers/seopress/seopress.php:140
+#, php-format
+msgid "No SEOPress data found for term %d."
+msgstr "Nessun dato SEOPress trovato per il termine %d."
+
+#: inc/importers/seopress/seopress.php:339
+msgid "No SEOPress global settings found to import."
+msgstr "Nessuna impostazione globale SEOPress trovata da importare."
+
+#: inc/importers/seopress/seopress.php:356
+msgid "SEOPress global settings imported successfully."
+msgstr "Impostazioni globali SEOPress importate con successo."
+
+#. translators: %s: error message.
+#: inc/importers/seopress/seopress.php:363
+#, php-format
+msgid "Error importing SEOPress global settings: %s"
+msgstr "Errore durante l'importazione delle impostazioni globali SEOPress: %s"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/admin-seo-bar/index.js:1
+#: build/bricks/index.js:1
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+#, js-format
+msgid "%1$d %2$s need attention."
+msgstr "%1$d %2$s necessitano attenzione."
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/admin-seo-bar/index.js:1
+#: build/bricks/index.js:1
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+msgid "All SEO checks passed."
+msgstr "Tutti i controlli SEO sono passati."
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/seo-popup/index.js:1
+msgid "Modern WordPress SEO Plugin Without the Bloat - SureRank"
+msgstr "Plugin SEO WordPress moderno senza appesantimenti - SureRank"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/seo-popup/index.js:1
+msgid "Verified account"
+msgstr "Account verificato"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/seo-popup/index.js:1
+#, js-format
+msgid "Check out my page: %s"
+msgstr "Guarda la mia pagina: %s"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+#: build/seo-popup/index.js:1
+msgid "From"
+msgstr "Da"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+msgid "Import/Export"
+msgstr "Importa/Esporta"
+
+#: build/admin-dashboard/index.js:1
+msgid "Transfer SEO settings or backup configurations with ease."
+msgstr "Trasferisci facilmente le impostazioni SEO o le configurazioni di backup."
+
+#: build/admin-dashboard/index.js:1
+msgid "Planned"
+msgstr "Pianificato"
+
+#: build/admin-dashboard/index.js:1
+msgid "Ultimate Addons for Elementor"
+msgstr "Ultimate Addons for Elementor"
+
+#: build/admin-dashboard/index.js:1
+msgid "Build modern websites with elementor addons."
+msgstr "Crea siti moderni con addon per Elementor."
+
+#: build/admin-dashboard/index.js:1
+msgid "Are you sure you want to leave this page? The import process will be interrupted."
+msgstr "Sei sicuro di voler lasciare questa pagina? Il processo di importazione verrà interrotto."
+
+#: build/admin-dashboard/index.js:1
+msgid "Import"
+msgstr "Importa"
+
+#: build/admin-dashboard/index.js:1
+msgid "Import SureRank Settings"
+msgstr "Importa impostazioni SureRank"
+
+#: build/admin-dashboard/index.js:1
+msgid "Are you sure you want to import these settings? This action will override all existing SureRank settings and cannot be undone."
+msgstr "Sei sicuro di voler importare queste impostazioni? Questa azione sovrascriverà tutte le impostazioni SureRank esistenti e non potrà essere annullata."
+
+#: build/admin-dashboard/index.js:1
+msgid "Import failed"
+msgstr "Importazione fallita"
+
+#: build/admin-dashboard/index.js:1
+msgid "Settings imported successfully!"
+msgstr "Impostazioni importate con successo!"
+
+#: build/admin-dashboard/index.js:1
+msgid "The imported settings will take effect after a page refresh. Reloading in 3 seconds…"
+msgstr "Le impostazioni importate avranno effetto dopo un aggiornamento della pagina. Ricaricamento tra 3 secondi…"
+
+#: build/admin-dashboard/index.js:1
+msgid "Import failed. Please check the file format."
+msgstr "Importazione fallita. Si prega di verificare il formato del file."
+
+#: build/admin-dashboard/index.js:1
+msgid "Import Settings"
+msgstr "Impostazioni di importazione"
+
+#: build/admin-dashboard/index.js:1
+msgid "This file can be obtained by exporting the settings on another site using the form below."
+msgstr "Questo file può essere ottenuto esportando le impostazioni da un altro sito utilizzando il modulo sottostante."
+
+#: build/admin-dashboard/index.js:1
+msgid "Export"
+msgstr "Esporta"
+
+#: build/admin-dashboard/index.js:1
+msgid "Toggle all"
+msgstr "Seleziona tutto"
+
+#: build/admin-dashboard/index.js:1
+msgid "Export failed"
+msgstr "Esportazione fallita"
+
+#: build/admin-dashboard/index.js:1
+msgid "Export failed. Please try again."
+msgstr "Esportazione fallita. Per favore riprova."
+
+#: build/admin-dashboard/index.js:1
+msgid "You can use this option to move your SureRank settings between sites. It’s helpful if you’re setting up multiple websites and want to reuse the same configuration. Just export from one site and import to another—easy and consistent."
+msgstr "Puoi usare questa opzione per spostare le impostazioni di SureRank tra i siti. È utile se stai configurando più siti web e vuoi riutilizzare la stessa configurazione. Basta esportare da un sito e importare in un altro—facile e coerente."
+
+#: build/seo-popup/index.js:1
+msgid "Analyze"
+msgstr "Analizza"
+
+#: build/seo-popup/index.js:1
+msgid "Page Checks"
+msgstr "Controlli della pagina"
+
+#: build/seo-popup/index.js:1
+msgid "SEO analysis is not available for this page."
+msgstr "L'analisi SEO non è disponibile per questa pagina."
+
+#: build/seo-popup/index.js:1
+msgid "Open SureRank Meta Box"
+msgstr "Apri la Meta Box di SureRank"
+
+#: inc/analyzer/post-analyzer.php:370
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+msgid "One or more images are missing alt text attributes."
+msgstr "Una o più immagini mancano degli attributi alt."
+
+#: inc/analyzer/post-analyzer.php:373
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+msgid "But don't worry, we will add them automatically for you."
+msgstr "Ma non preoccuparti, le aggiungeremo automaticamente per te."
+
+#: inc/analyzer/post-analyzer.php:376
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+msgid "You can add them manually or turn on auto-set image title and alt in the settings."
+msgstr "Puoi aggiungerle manualmente o attivare l'impostazione automatica del titolo e dell'alt delle immagini nelle impostazioni."
+
+#: inc/analyzer/utils.php:302
+#: build/seo-popup/index.js:1
+msgid "No focus keyword set to analyze title."
+msgstr "Nessuna parola chiave di focus impostata per analizzare il titolo."
+
+#: inc/analyzer/utils.php:309
+#: build/seo-popup/index.js:1
+msgid "No SEO title found to analyze."
+msgstr "Nessun titolo SEO trovato per l'analisi."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:317
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" found in SEO title."
+msgstr "Parola chiave di focus \"%s\" trovata nel titolo SEO."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:324
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" not found in SEO title."
+msgstr "Parola chiave di focus \"%s\" non trovata nel titolo SEO."
+
+#: inc/analyzer/utils.php:339
+#: build/seo-popup/index.js:1
+msgid "No focus keyword set to analyze meta description."
+msgstr "Nessuna parola chiave di focus impostata per analizzare la meta descrizione."
+
+#: inc/analyzer/utils.php:346
+#: build/seo-popup/index.js:1
+msgid "No meta description found to analyze."
+msgstr "Nessuna meta descrizione trovata per l'analisi."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:354
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" found in meta description."
+msgstr "Parola chiave di focus \"%s\" trovata nella meta descrizione."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:361
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" not found in meta description."
+msgstr "Parola chiave di focus \"%s\" non trovata nella meta descrizione."
+
+#: inc/analyzer/utils.php:376
+#: build/seo-popup/index.js:1
+msgid "No focus keyword set to analyze URL."
+msgstr "Nessuna parola chiave di focus impostata per analizzare l'URL."
+
+#: inc/analyzer/utils.php:383
+#: build/seo-popup/index.js:1
+msgid "No URL found to analyze."
+msgstr "Nessun URL trovato per l'analisi."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:395
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" found in URL."
+msgstr "Parola chiave di focus \"%s\" trovata nell'URL."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:402
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" not found in URL."
+msgstr "Parola chiave di focus \"%s\" non trovata nell'URL."
+
+#: inc/analyzer/utils.php:417
+#: build/seo-popup/index.js:1
+msgid "No focus keyword set to analyze content."
+msgstr "Nessuna parola chiave di focus impostata per analizzare il contenuto."
+
+#: inc/analyzer/utils.php:424
+#: build/seo-popup/index.js:1
+msgid "No content found to analyze."
+msgstr "Nessun contenuto trovato per l'analisi."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:437
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" found in content."
+msgstr "Parola chiave di focus \"%s\" trovata nel contenuto."
+
+#. translators: %s is the focus keyword.
+#: inc/analyzer/utils.php:444
+#: build/seo-popup/index.js:1
+#, php-format,js-format
+msgid "Focus keyword \"%s\" not found in content."
+msgstr "Parola chiave di focus \"%s\" non trovata nel contenuto."
+
+#: inc/google-search-console/site-verification.php:68
+msgid "This site is already verified with Google."
+msgstr "Questo sito è già verificato con Google."
+
+#: inc/google-search-console/site-verification.php:70
+msgid "Invalid site URL format for verification. Please check the URL."
+msgstr "Formato URL del sito non valido per la verifica. Per favore controlla l'URL."
+
+#: inc/google-search-console/site-verification.php:74
+msgid "Authentication expired. Please disconnect and reconnect your Google account."
+msgstr "Autenticazione scaduta. Per favore disconnetti e riconnetti il tuo account Google."
+
+#: inc/google-search-console/site-verification.php:77
+msgid "Access denied. Please disconnect and reconnect your Google account with the necessary permissions."
+msgstr "Accesso negato. Per favore disconnetti e riconnetti il tuo account Google con le autorizzazioni necessarie."
+
+#: inc/google-search-console/site-verification.php:80
+msgid "Verification resource not found. Please try again."
+msgstr "Risorsa di verifica non trovata. Per favore riprova."
+
+#: inc/google-search-console/site-verification.php:83
+msgid "Site verification conflict. This site may already be verified by another user."
+msgstr "Conflitto di verifica del sito. Questo sito potrebbe essere già verificato da un altro utente."
+
+#: inc/google-search-console/site-verification.php:86
+msgid "Too many verification requests. Please wait a moment and try again."
+msgstr "Troppi tentativi di verifica. Per favore aspetta un momento e riprova."
+
+#: inc/google-search-console/site-verification.php:91
+msgid "Google Site Verification service is temporarily unavailable. Please try again later."
+msgstr "Il servizio di verifica del sito Google è temporaneamente non disponibile. Per favore riprova più tardi."
+
+#. translators: %d: HTTP status code
+#: inc/google-search-console/site-verification.php:97
+#, php-format
+msgid "Site verification error (Code: %d). Please try again."
+msgstr "Errore di verifica del sito (Codice: %d). Per favore riprova."
+
+#: inc/google-search-console/site-verification.php:144
+msgid "No verification token received"
+msgstr "Nessun token di verifica ricevuto"
+
+#: inc/google-search-console/site-verification.php:229
+msgid "Site verification is pending. Google needs time to crawl and verify your site. This may take 1-2 hours or up to 2 days."
+msgstr "La verifica del sito è in attesa. Google ha bisogno di tempo per eseguire la scansione e verificare il tuo sito. Questo può richiedere da 1 a 2 ore o fino a 2 giorni."
+
+#: inc/google-search-console/site-verification.php:240
+msgid "Site verified successfully"
+msgstr "Sito verificato con successo"
+
+#: inc/google-search-console/site-verification.php:263
+msgid "Site added successfully"
+msgstr "Sito aggiunto con successo"
+
+#: inc/google-search-console/site-verification.php:332
+msgid "Property created successfully. Verification is pending and may take 1-2 hours or up to 2 days."
+msgstr "Proprietà creata con successo. La verifica è in attesa e può richiedere da 1 a 2 ore o fino a 2 giorni."
+
+#: inc/google-search-console/site-verification.php:333
+msgid "Verification is pending and may take 1-2 hours or up to 2 days."
+msgstr "La verifica è in attesa e può richiedere da 1 a 2 ore o fino a 2 giorni."
+
+#: inc/google-search-console/site-verification.php:343
+msgid "Property created and verified successfully"
+msgstr "Proprietà creata e verificata con successo"
+
+#: inc/google-search-console/site-verification.php:344
+msgid "Property verified successfully"
+msgstr "Proprietà verificata con successo"
+
+#: inc/modules/ai-auth/api.php:78
+msgid "No access key provided."
+msgstr "Nessuna chiave di accesso fornita."
+
+#: inc/modules/ai-auth/api.php:88
+msgid "Failed to save authentication data."
+msgstr "Impossibile salvare i dati di autenticazione."
+
+#: inc/modules/ai-auth/api.php:91
+msgid "Authentication data saved."
+msgstr "Dati di autenticazione salvati."
+
+#: inc/modules/ai-auth/api.php:103
+msgid "Authentication is already completed."
+msgstr "L'autenticazione è già completata."
+
+#: inc/modules/ai-auth/controller.php:67
+msgid "Failed to encode the token data."
+msgstr "Impossibile codificare i dati del token."
+
+#: inc/modules/ai-auth/controller.php:100
+msgid "Failed to decode the access key."
+msgstr "Impossibile decodificare la chiave di accesso."
+
+#: inc/modules/ai-auth/controller.php:111
+msgid "Failed to decrypt the access key."
+msgstr "Impossibile decriptare la chiave di accesso"
+
+#: inc/modules/ai-auth/controller.php:118
+msgid "Failed to json decode the decrypted data."
+msgstr "Impossibile decodificare in json i dati decriptati"
+
+#: inc/modules/ai-auth/controller.php:123
+msgid "Nonce verification failed."
+msgstr "Verifica del nonce fallita"
+
+#: inc/modules/ai-auth/controller.php:128
+msgid "No user email found in the decrypted data."
+msgstr "Nessuna email utente trovata nei dati decriptati"
+
+#: inc/modules/ai-auth/controller.php:151
+msgid "No authentication data found."
+msgstr "Nessun dato di autenticazione trovato"
+
+#: inc/modules/ai-auth/controller.php:155
+msgid "No data found for the provided key."
+msgstr "Nessun dato trovato per la chiave fornita"
+
+#: inc/modules/content-generation/api.php:79
+msgid "Post ID whose content needs to be generated (optional)"
+msgstr "ID del post di cui generare il contenuto (opzionale)"
+
+#: inc/modules/content-generation/api.php:86
+msgid "Type of content to generate: page title, page description, social title, social description"
+msgstr "Tipo di contenuto da generare: titolo della pagina, descrizione della pagina, titolo sociale, descrizione sociale"
+
+#: inc/modules/content-generation/api.php:108
+msgid "Invalid Content Type"
+msgstr "Tipo di contenuto non valido"
+
+#. translators: %1$s: Valid content types
+#: inc/modules/content-generation/api.php:110
+#, php-format
+msgid "The content type needs to be one of these types: \"%1$s\""
+msgstr "Il tipo di contenuto deve essere uno di questi: \"%1$s\""
+
+#: inc/modules/content-generation/api.php:125
+#: inc/modules/content-generation/api.php:126
+msgid "Invalid post ID"
+msgstr "ID del post non valido"
+
+#: inc/modules/content-generation/controller.php:91
+#: inc/modules/content-generation/controller.php:103
+msgid "Failed to generate content."
+msgstr "Impossibile generare il contenuto"
+
+#. translators: %s is response code
+#: inc/modules/content-generation/controller.php:97
+#, php-format
+msgid "Failed to generate content with error code %s."
+msgstr "Impossibile generare il contenuto con il codice di errore %s"
+
+#: inc/modules/fix-seo-checks/api.php:115
+msgid "An unexpected error occurred. Please try again."
+msgstr "Si è verificato un errore imprevisto. Per favore riprova"
+
+#: inc/modules/fix-seo-checks/page.php:62
+#: inc/modules/fix-seo-checks/page.php:71
+msgid "An error occurred while applying the content generation fix."
+msgstr "Si è verificato un errore durante l'applicazione della correzione di generazione del contenuto"
+
+#: inc/modules/fix-seo-checks/page.php:100
+msgid "Term not found."
+msgstr "Termine non trovato"
+
+#: inc/modules/fix-seo-checks/page.php:106
+msgid "Post not found or not published."
+msgstr "Post non trovato o non pubblicato"
+
+#: inc/modules/fix-seo-checks/page.php:130
+msgid "Invalid input for page title fix."
+msgstr "Input non valido per la correzione del titolo della pagina"
+
+#: inc/modules/fix-seo-checks/page.php:131
+msgid "Page title fix applied successfully."
+msgstr "Correzione del titolo della pagina applicata con successo"
+
+#: inc/modules/fix-seo-checks/page.php:152
+msgid "Invalid input for meta description fix."
+msgstr "Input non valido per la correzione della meta descrizione"
+
+#: inc/modules/fix-seo-checks/page.php:153
+msgid "Meta description fix applied successfully."
+msgstr "Correzione della meta descrizione applicata con successo"
+
+#: build/admin-dashboard/index.js:1
+msgid "Fix It For Me"
+msgstr "Correggilo per me"
+
+#: build/admin-dashboard/index.js:1
+msgid "Not Verified"
+msgstr "Non verificato"
+
+#: build/admin-dashboard/index.js:1
+msgid "Not Connected"
+msgstr "Non connesso"
+
+#: build/admin-dashboard/index.js:1
+msgid "Let's Get Your Site Connected"
+msgstr "Connetti il tuo sito"
+
+#: build/admin-dashboard/index.js:1
+msgid "Connect it now to see SureRank insights. Your site will usually be verified instantly, though Google may take up to 1-2 days in some situations."
+msgstr "Connettiti ora per vedere le intuizioni di SureRank. Il tuo sito sarà di solito verificato istantaneamente, anche se Google può impiegare fino a 1-2 giorni in alcune situazioni"
+
+#: build/admin-dashboard/index.js:1
+msgid "Failed to create property"
+msgstr "Impossibile creare la proprietà"
+
+#: build/admin-dashboard/index.js:1
+msgid "Verification is pending and may take 1-2 hours or up to 2 days. Your site has been added to Search Console. Reloading in 2 seconds…"
+msgstr "La verifica è in sospeso e può richiedere da 1 a 2 ore o fino a 2 giorni. Il tuo sito è stato aggiunto a Search Console. Ricarico tra 2 secondi…"
+
+#: build/admin-dashboard/index.js:1
+msgid "The changes will take effect after a page refresh. Reloading in 2 seconds…"
+msgstr "Le modifiche avranno effetto dopo un aggiornamento della pagina. Ricarico tra 2 secondi…"
+
+#: build/admin-dashboard/index.js:1
+msgid "Select Site"
+msgstr "Seleziona sito"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+msgid "Enabling this creates author archive pages that list all posts by each author, helping showcase contributions and strengthen SEO signals. If disabled, author archive pages redirect to the homepage."
+msgstr "Abilitando questa funzione si creano pagine di archivio autore che elencano tutti i post di ogni autore, aiutando a mostrare i contributi e rafforzare i segnali SEO. Se disabilitato, le pagine di archivio autore reindirizzano alla homepage"
+
+#: build/admin-dashboard/index.js:1
+#: build/admin-onboarding/index.js:1
+msgid "Enabling this creates date archive pages that group posts by month or year, making it easier for visitors to browse content chronologically and for search engines to index time-based posts. If disabled, date archive pages redirect to the homepage."
+msgstr "Abilitando questa funzione si creano pagine di archivio per data che raggruppano i post per mese o anno, facilitando la navigazione cronologica dei contenuti e l'indicizzazione da parte dei motori di ricerca. Se disabilitato, le pagine di archivio per data reindirizzano alla homepage"
+
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+#, js-format
+msgid "%s Issue Detected"
+msgid_plural "%s Issues Detected"
+msgstr[0] "%s Problema rilevato"
+msgstr[1] ""
+
+#: build/elementor/index.js:1
+#: build/seo-popup/index.js:1
+#, js-format
+msgid "%s Warning Detected"
+msgid_plural "%s Warnings Detected"
+msgstr[0] "%s Avviso rilevato"
+msgstr[1] ""
+
+#: build/seo-popup/index.js:1
+msgid "To see keyword-specific SEO checks, first set a focus keyword under the Optimize tab."
+msgstr "Per vedere i controlli SEO specifici per parola chiave, imposta prima una parola chiave di focus nella scheda Ottimizza"
+
+#: build/seo-popup/index.js:1
+msgid "Enter a focus keyword to see keyword-specific SEO checks."
+msgstr "Inserisci una parola chiave di focus per vedere i controlli SEO specifici per parola chiave"
+
+#: build/seo-popup/index.js:1
+msgid "Keyword Checks"
+msgstr "Controlli delle parole chiave"

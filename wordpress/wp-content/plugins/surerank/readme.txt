@@ -1,11 +1,11 @@
-## SureRank – SEO Assistant with Meta Tags, Social Preview, XML Sitemap, and Schema ##
+## SureRank SEO – Smart Assistant with Meta Tags, Social Preview, XML Sitemap, and Schema ##
 Contributors: brainstormforce
 Donate link: https://www.paypal.me/BrainstormForce
 Tags: seo, wordpress seo, xml sitemap, schema, google search console
 Requires at least: 6.8
 Tested up to: 6.8
 Requires PHP: 8.0
-Stable tag: 1.2.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,6 +16,8 @@ SureRank – SEO Assistant with Meta Tags, Social Preview, XML Sitemap, and Sche
 Powerful, lightweight SEO plugin to manage search and social previews, generate XML sitemap, add schema markup — and optimize content.
 
 ★★★★★
+
+[youtube https://www.youtube.com/watch?v=GEeTu2D74Z8]
 
 SureRank was born from a simple idea: SEO doesn’t have to be hard, bloated, or overwhelming.
 
@@ -292,6 +294,39 @@ Brainstorm Force
 
 
 == Changelog ==
+
+### 1.4.1 - 26-September-2025 ###
+* Fix: Fixed an issue where the WooCommerce product image wasn't opening when clicked on zoom in due to a conflict with the SureRank plugin.
+
+
+### 1.4.0 - 23-September-2025 ###
+* New: Added Focus Keyword Checks for Page-level SEO.
+* Improvement: SureRank now automatically adds alt and title text to images on the frontend.
+* Improvement: Enhanced code quality and UI/UX.
+* Improvement: SureRank settings are now only accessible to users with the required capability.
+* Improvement: Google Search Console: The current site can now be verified directly from the SureRank dashboard.
+* Security Fix: This release addressed an important security bug. Props to Darius from Patchstack for reporting it responsibly. Please make sure you are using the latest version on your website.
+
+### 1.3.2 - 16-September-2025 ###
+* Fix: Fixed an issue where SureRank Pro components won't get loaded in some edge cases.
+
+= 1.3.1 - 11-September-2025 =
+* Fix: Fixed an issue where Product Schema was not showing correctly on SureCart products.
+
+= 1.3.0 - 04-September-2025 =
+* New: Import/Export functionality for SureRank settings
+* New: Migration – Ability to migrate from the SEOPress plugin to SureRank
+* Improvement: Added a tooltip to the Elementor Editor SureRank Meta Box trigger button
+* Improvement: Introduced a new UI for Twitter previews in the Metabox and General settings
+* Improvement: Enhanced code quality and UI/UX
+* Improvement: Included homepage link in the sitemap XML
+* Fix: Ensured compatibility with Bricks Builder v2.0.1
+* Fix: Ensured the Gutenberg sidebar doesn’t close when the SureRank panel is closed
+* Fix: Resolved an issue with the SEO Bar that displayed an incorrect status despite the page being optimized
+* Fix: Resolved an issue where duplicate canonical meta tags were printed on front page.
+
+= 1.2.1 - 28-August-2025 =
+* Fix: Fixed an issue where the index sitemap date was in an incorrect format.
 
 = 1.2.0 - 18-August-2025 =
 * New: Added the ability to edit the robots.txt file via the SureRank Robots Settings Editor.
